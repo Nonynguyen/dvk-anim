@@ -1,0 +1,6 @@
+_d="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; while [ ! -f "$_d/.dvk_root" ] && [ "$_d" != / ]; do _d="$(dirname "$_d")"; done; . "$_d/moi_truong.sh"
+export ANVAY=1; V=$DVK/anims/riu/tmp/xuong/venv/Scripts/python.exe; B="$DVK_BLENDER"
+G1=${1:-164,165,166,166.5,167,167.5,168,168.5}; G2=${2:-169,170,172,176,181,183,185,188}; ff(){ python -c "print(','.join(str(int((float(x)-78)*2)) for x in '$1'.split(',')))"; }
+(bash anims/giao/tmp/h7/r2.sh $(ff $G1) Chuoi A,B,C 420; $V anims/giao/tmp/h7/kiem2/sh.py Chuoi $G1 A,B,C+v q1.jpg 8 240) & (bash anims/giao/tmp/h7/r2.sh $(ff $G2) Chuoi A,B,C 420; $V anims/giao/tmp/h7/kiem2/sh.py Chuoi $G2 A,B,C+v q2.jpg 8 240) &
+("$B" -b --factory-startup anims/giao/tmp/h7/Danh.blend -P anims/giao/tmp/h7/tay4.py 2>&1 | grep -E "^CK|Error" >anims/giao/tmp/h7/t4.txt) & (bash anims/giao/tmp/h7/tay.sh > anims/giao/tmp/h7/tay5.txt) & (bash anims/giao/tmp/h7/do.sh > anims/giao/tmp/h7/do.txt 2>&1) & wait
+grep -E "^CK 1(6[4-9]|7[0268]|8[0-4])" anims/giao/tmp/h7/t4.txt | sed 's/ O .*nguc \[/ nguc [/;s/ [uv] \[[^]]*\]//g'; sed -n '1,/## Ve1 r/p' anims/giao/tmp/h7/tay5.txt; grep -E "^CK   [a-z]|noi " anims/giao/tmp/h7/do.txt | grep -v "giat giao" | cut -c1-110; grep "CK Danh4 |\|CK Thu |" anims/giao/tmp/h7/do.txt | cut -c1-420

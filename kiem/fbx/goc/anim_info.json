@@ -1,0 +1,186 @@
+{
+ "fps": 30,
+ "don_vi": "cm",
+ "so_xuong": 74,
+ "skeleton": "SK_NuHiepSi v3 (74 xuong)",
+ "ghi_chu_nhap": [
+  "Khong root motion, root dung yen.",
+  "Sword_R co khoa vi tri: dat Translation Retargeting cua Sword_R = Animation.",
+  "Kiem gan vao Sword_R, khong them offset.",
+  "Chua thu trong UE."
+ ],
+ "clip": {
+  "AS_Idle": {
+   "file": "AS_Idle.fbx",
+   "sha256": "656eee84598ebe45e9f9abd772d846f4602ee471b895a4107ffa02bb65a6f48b",
+   "dai_khung": 210,
+   "dai_s": 7.0,
+   "lap": true,
+   "toc_do_cm_s": 0,
+   "blend_vao_s": 0.2,
+   "blend_ra_s": 0.2,
+   "do": {
+    "truot_chan_max_cm_khung": 0.004,
+    "ban_tay_lun_max_mm": 1.2,
+    "kiem_thap_nhat_cm": 0.4
+   }
+  },
+  "AS_Walk": {
+   "file": "AS_Walk.fbx",
+   "sha256": "7e54630d571247231e554578cc04d8cc300a13bd2b2d6dede39749aaa37ffacb",
+   "dai_khung": 26,
+   "dai_s": 0.867,
+   "lap": true,
+   "toc_do_cm_s": 180,
+   "blend_vao_s": 0.15,
+   "blend_ra_s": 0.15,
+   "notify_buoc_chan": {
+    "trai": 0,
+    "phai": 13
+   },
+   "buoc_cm": 78,
+   "do": {
+    "truot_chan_max_cm_khung": 0.278,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 20.98
+   }
+  },
+  "AS_Run": {
+   "file": "AS_Run.fbx",
+   "sha256": "0ad3d1a3cefecdb5ef2539c7d8d4dbfb75841ca44f46d72f8fccc5654130d8d4",
+   "dai_khung": 20,
+   "dai_s": 0.667,
+   "lap": true,
+   "toc_do_cm_s": 420,
+   "blend_vao_s": 0.15,
+   "blend_ra_s": 0.15,
+   "notify_buoc_chan": {
+    "trai": 0,
+    "phai": 10
+   },
+   "buoc_cm": 140,
+   "do": {
+    "truot_chan_max_cm_khung": 0.439,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 55.8
+   }
+  },
+  "AS_Slash": {
+   "file": "AS_Slash.fbx",
+   "sha256": "f19267af1698ae9a09e5d3608dcae0cac24985ef0c56bb69d58cd3781431f554",
+   "dai_khung": 45,
+   "dai_s": 1.5,
+   "lap": false,
+   "toc_do_cm_s": 0,
+   "blend_vao_s": 0.08,
+   "blend_ra_s": 0.12,
+   "notify_luoi_nhanh_nhat_khung": 22,
+   "notify_luoi_nhanh_nhat_s": 0.733,
+   "cua_so_chem_khung": [
+    20,
+    24
+   ],
+   "bat_dau_nhac_kiem_khung": 8,
+   "kiem_cham_dat_lai_khung": 37,
+   "ghi_chu": "Chi dung khi dang dung o AS_Idle: bat dau va ket thuc dung AS_Idle khung 0 (kiem cam dat). Dang di hoac chay thi dung AS_SlashMove.",
+   "do": {
+    "truot_chan_max_cm_khung": 0.349,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 0.4
+   }
+  },
+  "AS_IdleToWalk": {
+   "file": "AS_IdleToWalk.fbx",
+   "sha256": "e8ed7d6b362b788a26bbc32515372a3c00a030ce4e708f3caf0aba44bf46fbfd",
+   "dai_khung": 18,
+   "dai_s": 0.6,
+   "lap": false,
+   "toc_do_cm_s": "theo duong cong",
+   "blend_vao_s": 0.1,
+   "blend_ra_s": 0.05,
+   "noi_vao": "AS_Walk khung 13 (0.433 s, pha 0.5)",
+   "toc_do_capsule_cm_s": "180 * (t/0.6)^1.314",
+   "quang_duong_cm": 46.7,
+   "do": {
+    "truot_chan_max_cm_khung": 0.25,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 0.4
+   }
+  },
+  "AS_WalkToIdle": {
+   "file": "AS_WalkToIdle.fbx",
+   "sha256": "c06ba86f1d2d8e463bf82fbe5084df51838423c4d70067d5edbe0dc3bf706110",
+   "dai_khung": 18,
+   "dai_s": 0.6,
+   "lap": false,
+   "toc_do_cm_s": "theo duong cong",
+   "blend_vao_s": 0.12,
+   "blend_ra_s": 0.05,
+   "bat_dau_tu": "AS_Walk khung 0 (chan trai cham dat)",
+   "noi_vao": "AS_Idle khung 0",
+   "toc_do_capsule_cm_s": "180 * (1 - t/0.6)^2.447",
+   "quang_duong_cm": 31.3,
+   "do": {
+    "truot_chan_max_cm_khung": 0.247,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 0.4
+   }
+  },
+  "AS_SlashMove": {
+   "file": "AS_SlashMove.fbx",
+   "sha256": "1acf8e4a7effc04eacc61f18d500e21f2a5e223a50bc675cb614c454d9663685",
+   "dai_khung": 32,
+   "dai_s": 1.067,
+   "lap": false,
+   "toc_do_cm_s": 0,
+   "blend_vao_s": 0.1,
+   "blend_ra_s": 0.12,
+   "notify_luoi_nhanh_nhat_khung": 15,
+   "notify_luoi_nhanh_nhat_s": 0.5,
+   "cua_so_chem_khung": [
+    13,
+    17
+   ],
+   "bat_dau_va_ket_thuc": "AS_Walk khung 0 (chan trai truoc), ca Sword_R",
+   "ghi_chu": [
+    "Dung khi dang di hoac chay. Nhan vat dung tai cho: dua toc do capsule ve 0 trong 0,1 s dau.",
+    "Con giu phim di: tron ra 0,12 s va cho Walk chay lai tu khung 0.",
+    "Da tha phim di: phat tiep AS_WalkToIdle tu khung 0, khong can tron. Dung tron thang ve AS_Idle, kiem se nhay.",
+    "Luc tron vao co truot va lun chan khoang 0,1 s, nang nhat khi chan phai o truoc. Xem report.md."
+   ],
+   "do": {
+    "truot_chan_max_cm_khung": 0.127,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": 27.59
+   }
+  },
+  "AS_SlashMove_R": {
+   "file": "AS_SlashMove_R.fbx",
+   "sha256": "b1cddf91fd48d7ec78066a0547c186466b1ef1759e097c3326c1d8351b81da08",
+   "dai_khung": 32,
+   "dai_s": 1.067,
+   "lap": false,
+   "toc_do_cm_s": 0,
+   "blend_vao_s": 0.1,
+   "blend_ra_s": 0.12,
+   "notify_luoi_nhanh_nhat_khung": 15,
+   "notify_luoi_nhanh_nhat_s": 0.5,
+   "cua_so_chem_khung": [
+    13,
+    17
+   ],
+   "bat_dau_va_ket_thuc": "AS_Walk khung 13 (chan phai truoc), ca Sword_R",
+   "ghi_chu": [
+    "Ban chan phai cua AS_SlashMove. Tam dung o day: chua do nguong chon theo pha buoc, chua kiem tren luoi moi.",
+    "Con giu phim di: cho Walk chay lai tu khung 13.",
+    "Da tha phim di: chua co clip dung cho the chan nay (AS_WalkToIdle bat dau o Walk khung 0)."
+   ],
+   "do": {
+    "truot_chan_max_cm_khung": 0.12,
+    "ban_tay_lun_max_mm": 4.5,
+    "kiem_thap_nhat_cm": null
+   }
+  }
+ },
+ "bo": "v2_cmu"
+}

@@ -1,0 +1,5120 @@
+{
+"139": {
+"RL": [
+[
+792,
+506
+],
+[
+757,
+638
+],
+[
+865,
+720
+]
+],
+"LL": [
+[
+848,
+477
+],
+[
+848,
+535
+],
+[
+970,
+645
+]
+],
+"axe": {
+"butt": [
+880,
+138
+],
+"head": [
+580,
+522
+],
+"blade": [
+-0.79,
+-0.62
+],
+"depth": -0.78,
+"conf": 0.8
+},
+"grip": {
+"R": 0.8,
+"L": 0.17
+},
+"yaw": {
+"pelvis": -55,
+"chest": -30
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "RA upper arm hidden behind torso."
+},
+"140": {
+"RL": [
+[
+783.6,
+508.45
+],
+[
+746.5,
+633.8
+],
+[
+858.35,
+714.75
+]
+],
+"LL": [
+[
+850.45,
+481.55
+],
+[
+879.5,
+544.8
+],
+[
+992.05,
+645.0
+]
+],
+"axe": {
+"butt": [
+895.75,
+122.25
+],
+"head": [
+592.25,
+509.4
+],
+"blade": [
+-0.79,
+-0.62
+],
+"depth": -0.777,
+"conf": 0.8
+},
+"grip": {
+"R": 0.793,
+"L": 0.181
+},
+"yaw": {
+"pelvis": -51.5,
+"chest": -28.25
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "between 139 and 142, checked on overlay. RA upper arm hidden behind torso."
+},
+"142": {
+"RL": [
+[
+768,
+513
+],
+[
+727,
+626
+],
+[
+846,
+705
+]
+],
+"LL": [
+[
+855,
+490
+],
+[
+938,
+563
+],
+[
+1033,
+645
+]
+],
+"axe": {
+"butt": [
+925,
+93
+],
+"head": [
+615,
+486
+],
+"blade": [
+-0.79,
+-0.62
+],
+"depth": -0.77,
+"conf": 0.8
+},
+"grip": {
+"R": 0.78,
+"L": 0.2
+},
+"yaw": {
+"pelvis": -45,
+"chest": -25
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "RA upper arm hidden behind torso."
+},
+"143": {
+"RL": [
+[
+759.25,
+524.9
+],
+[
+718.25,
+629.85
+],
+[
+834.1,
+703.25
+]
+],
+"LL": [
+[
+861.65,
+507.15
+],
+[
+939.4,
+583.65
+],
+[
+1025.65,
+666.0
+]
+],
+"axe": {
+"butt": [
+939.0,
+91.6
+],
+"head": [
+629.7,
+463.6
+],
+"blade": [
+-0.769,
+-0.641
+],
+"depth": -0.787,
+"conf": 0.8
+},
+"grip": {
+"R": 0.759,
+"L": 0.207
+},
+"yaw": {
+"pelvis": -41.5,
+"chest": -23.25
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "between 142 and 145, checked on overlay. RA upper arm hidden behind torso."
+},
+"145": {
+"RL": [
+[
+743,
+547
+],
+[
+702,
+637
+],
+[
+812,
+700
+]
+],
+"LL": [
+[
+874,
+539
+],
+[
+942,
+622
+],
+[
+1012,
+705
+]
+],
+"axe": {
+"butt": [
+965,
+89
+],
+"head": [
+657,
+422
+],
+"blade": [
+-0.73,
+-0.68
+],
+"depth": -0.82,
+"conf": 0.8
+},
+"grip": {
+"R": 0.72,
+"L": 0.22
+},
+"yaw": {
+"pelvis": -35,
+"chest": -20
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "RA upper arm hidden behind torso."
+},
+"146": {
+"RL": [
+[
+745,
+548
+],
+[
+690,
+647
+],
+[
+792,
+703
+]
+],
+"LL": [
+[
+877,
+551
+],
+[
+960,
+655
+],
+[
+1020,
+745
+]
+],
+"axe": {
+"butt": [
+1000,
+110
+],
+"head": [
+675,
+358
+],
+"blade": [
+-0.6,
+-0.8
+],
+"depth": -0.85,
+"conf": 0.8
+},
+"grip": {
+"R": 0.73,
+"L": 0.22
+},
+"yaw": {
+"pelvis": -25,
+"chest": -15
+},
+"depth": {
+"RA": [
+-0.5,
+-0.2
+],
+"LA": [
+0.2,
+-0.3
+],
+"RL": [
+0.1,
+-0.4
+],
+"LL": [
+0.7,
+-0.1
+],
+"T": -0.2
+},
+"plant": "none",
+"conf": {
+"RA": 0.5,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "RA upper arm hidden behind torso."
+},
+"149": {
+"T": [
+[
+940,
+292
+],
+[
+905,
+360
+],
+[
+860,
+545
+]
+],
+"RL": [
+[
+783,
+550
+],
+[
+687,
+648
+],
+[
+738,
+735
+]
+],
+"LL": [
+[
+884,
+553
+],
+[
+973,
+678
+],
+[
+1008,
+818
+]
+],
+"axe": {
+"butt": [
+1058,
+156
+],
+"head": [
+708,
+246
+],
+"blade": [
+-0.2,
+-0.98
+],
+"depth": -0.89,
+"conf": 0.8
+},
+"grip": {
+"R": 0.8,
+"L": 0.22
+},
+"yaw": {
+"pelvis": -10,
+"chest": -10
+},
+"depth": {
+"RA": [
+0.2,
+-0.5
+],
+"LA": [
+0.2,
+-0.5
+],
+"RL": [
+-0.1,
+-0.6
+],
+"LL": [
+0.3,
+0
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.65,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "149 and 150 are the same picture"
+},
+"150": {
+"T": [
+[
+940,
+292
+],
+[
+905,
+360
+],
+[
+860,
+545
+]
+],
+"RL": [
+[
+783,
+550
+],
+[
+687,
+648
+],
+[
+738,
+735
+]
+],
+"LL": [
+[
+884,
+553
+],
+[
+973,
+678
+],
+[
+1008,
+818
+]
+],
+"axe": {
+"butt": [
+1058,
+156
+],
+"head": [
+708,
+246
+],
+"blade": [
+-0.2,
+-0.98
+],
+"depth": -0.89,
+"conf": 0.8
+},
+"grip": {
+"R": 0.8,
+"L": 0.22
+},
+"yaw": {
+"pelvis": -10,
+"chest": -10
+},
+"depth": {
+"RA": [
+0.2,
+-0.5
+],
+"LA": [
+0.2,
+-0.5
+],
+"RL": [
+-0.1,
+-0.6
+],
+"LL": [
+0.3,
+0
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.65,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "149 and 150 are the same picture"
+},
+"151": {
+"RL": [
+[
+850,
+580
+],
+[
+690,
+642
+],
+[
+632,
+680
+]
+],
+"LL": [
+[
+930,
+590
+],
+[
+985,
+738
+],
+[
+988,
+832
+]
+],
+"axe": {
+"butt": [
+1122,
+692
+],
+"head": [
+916,
+96
+],
+"blade": [
+0.94,
+-0.33
+],
+"depth": -0.55,
+"conf": 0.85
+},
+"grip": {
+"R": 0.53,
+"L": 0.12
+},
+"yaw": {
+"pelvis": 25,
+"chest": 35
+},
+"depth": {
+"RA": [
+0.2,
+0.5
+],
+"LA": [
+0.5,
+0.5
+],
+"RL": [
+-0.4,
+-0.4
+],
+"LL": [
+0.2,
+0.1
+],
+"T": 0.6
+},
+"plant": "L",
+"conf": {
+"RA": 0.6,
+"LA": 0.55,
+"RL": 0.6,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "torso folded toward camera, shoulders hidden by hood; blade edge leads to screen right"
+},
+"152": {
+"RA": [
+[
+1060,
+690
+],
+[
+1058,
+848
+],
+[
+1152,
+874
+]
+],
+"LA": [
+[
+1150,
+730
+],
+[
+1222,
+822
+],
+[
+1170,
+892
+]
+],
+"RL": [
+[
+859,
+650
+],
+[
+712,
+725
+],
+[
+640,
+705
+]
+],
+"LL": [
+[
+936,
+670
+],
+[
+980,
+850
+],
+[
+972,
+908
+]
+],
+"axe": {
+"butt": [
+1060,
+858
+],
+"head": [
+1636,
+880
+],
+"blade": [
+0,
+1
+],
+"depth": 0.62,
+"conf": 0.7
+},
+"grip": {
+"R": 0.24,
+"L": 0.12
+},
+"yaw": {
+"pelvis": 45,
+"chest": 80
+},
+"depth": {
+"RA": [
+0.4,
+0.1
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+-0.3,
+-0.3
+],
+"LL": [
+0.6,
+-0.7
+],
+"T": 0.4
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.4,
+"RL": 0.8,
+"LL": 0.65,
+"T": 0.8
+},
+"note": "GROUND HIT. Butt hidden behind RA forearm. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"153": {
+"RA": [
+[
+1080,
+570
+],
+[
+1062,
+742
+],
+[
+1160,
+780
+]
+],
+"LA": [
+[
+1165,
+680
+],
+[
+1250,
+790
+],
+[
+1180,
+832
+]
+],
+"RL": [
+[
+880,
+616
+],
+[
+757,
+655
+],
+[
+638,
+640
+]
+],
+"LL": [
+[
+952,
+635
+],
+[
+980,
+815
+],
+[
+945,
+848
+]
+],
+"axe": {
+"butt": [
+1055,
+781
+],
+"head": [
+1612,
+781
+],
+"blade": [
+0,
+1
+],
+"depth": 0.68,
+"conf": 0.7
+},
+"grip": {
+"R": 0.25,
+"L": 0.13
+},
+"yaw": {
+"pelvis": 65,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.3,
+0.1
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+-0.1,
+-0.3
+],
+"LL": [
+0.5,
+-0.6
+],
+"T": 0.2
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Butt hidden behind RA forearm. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"154": {
+"RA": [
+[
+1150,
+545
+],
+[
+1095,
+665
+],
+[
+1162,
+737
+]
+],
+"LA": [
+[
+1190,
+600
+],
+[
+1240,
+706
+],
+[
+1165,
+778
+]
+],
+"RL": [
+[
+925,
+570
+],
+[
+858,
+642
+],
+[
+700,
+640
+]
+],
+"LL": [
+[
+970,
+598
+],
+[
+985,
+740
+],
+[
+928,
+815
+]
+],
+"axe": {
+"butt": [
+1055,
+756
+],
+"head": [
+1590,
+741
+],
+"blade": [
+0.03,
+1
+],
+"depth": 0.7,
+"conf": 0.9
+},
+"grip": {
+"R": 0.26,
+"L": 0.15
+},
+"yaw": {
+"pelvis": 80,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.3
+],
+"LL": [
+0.1,
+-0.2
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.5,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "butt visible beside LL kneecap. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"156": {
+"LA": [
+[
+1205,
+610
+],
+[
+1232,
+712
+],
+[
+1160,
+790
+]
+],
+"RL": [
+[
+955,
+541
+],
+[
+938,
+685
+],
+[
+772,
+715
+]
+],
+"LL": [
+[
+996,
+559
+],
+[
+1005,
+762
+],
+[
+915,
+825
+]
+],
+"axe": {
+"butt": [
+1054,
+781
+],
+"head": [
+1597,
+775
+],
+"blade": [
+0,
+1
+],
+"depth": 0.7,
+"conf": 0.9
+},
+"grip": {
+"R": 0.26,
+"L": 0.14
+},
+"yaw": {
+"pelvis": 85,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.2
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.5,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"157": {
+"LA": [
+[
+1210,
+635
+],
+[
+1226,
+722
+],
+[
+1160,
+803
+]
+],
+"RL": [
+[
+960,
+545
+],
+[
+1000,
+678
+],
+[
+888,
+822
+]
+],
+"LL": [
+[
+1006,
+554
+],
+[
+1015,
+778
+],
+[
+905,
+835
+]
+],
+"axe": {
+"butt": [
+1056,
+797
+],
+"head": [
+1607,
+801
+],
+"blade": [
+0,
+1
+],
+"depth": 0.71,
+"conf": 0.9
+},
+"grip": {
+"R": 0.27,
+"L": 0.15
+},
+"yaw": {
+"pelvis": 88,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.5,
+"RL": 0.8,
+"LL": 0.55,
+"T": 0.8
+},
+"note": "RL foot landing, toe first; LL foot hidden behind it. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"159": {
+"RA": [
+[
+1194,
+595
+],
+[
+1115,
+708
+],
+[
+1185,
+788
+]
+],
+"LA": [
+[
+1210,
+640
+],
+[
+1226,
+733
+],
+[
+1172,
+810
+]
+],
+"RL": [
+[
+970,
+570
+],
+[
+1045,
+665
+],
+[
+945,
+848
+]
+],
+"LL": [
+[
+1000,
+570
+],
+[
+1045,
+815
+],
+[
+880,
+802
+]
+],
+"axe": {
+"butt": [
+1066,
+807
+],
+"head": [
+1595,
+800
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.9
+},
+"grip": {
+"R": 0.29,
+"L": 0.18
+},
+"yaw": {
+"pelvis": 88,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.5,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"160": {
+"RA": [
+[
+1197.5,
+596.0
+],
+[
+1113.5,
+725.0
+],
+[
+1197.5,
+784.0
+]
+],
+"LA": [
+[
+1211.0,
+645.0
+],
+[
+1228.0,
+734.0
+],
+[
+1183.5,
+810.0
+]
+],
+"RL": [
+[
+965.0,
+580.0
+],
+[
+1060.0,
+665.0
+],
+[
+951.5,
+851.5
+]
+],
+"LL": [
+[
+995.0,
+577.5
+],
+[
+1062.5,
+824.0
+],
+[
+887.5,
+797.0
+]
+],
+"axe": {
+"butt": [
+1063.0,
+798.5
+],
+"head": [
+1584.0,
+792.5
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": 0.73,
+"conf": 0.775
+},
+"grip": {
+"R": 0.335,
+"L": 0.215
+},
+"yaw": {
+"pelvis": 89.0,
+"chest": 84.0
+},
+"depth": {
+"RA": [
+0.2,
+0.0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0.0,
+-0.2
+],
+"T": 0.0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.475,
+"RL": 0.8,
+"LL": 0.75,
+"T": 0.8
+},
+"note": "between 159 and 161, checked on overlay. LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"161": {
+"RA": [
+[
+1201,
+597
+],
+[
+1112,
+742
+],
+[
+1210,
+780
+]
+],
+"LA": [
+[
+1212,
+650
+],
+[
+1230,
+735
+],
+[
+1195,
+810
+]
+],
+"RL": [
+[
+960,
+590
+],
+[
+1075,
+665
+],
+[
+958,
+855
+]
+],
+"LL": [
+[
+990,
+585
+],
+[
+1080,
+833
+],
+[
+895,
+792
+]
+],
+"axe": {
+"butt": [
+1060,
+790
+],
+"head": [
+1573,
+785
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.38,
+"L": 0.25
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"165": {
+"RA": [
+[
+1180,
+600
+],
+[
+1138,
+768
+],
+[
+1225,
+788
+]
+],
+"LA": [
+[
+1210,
+640
+],
+[
+1248,
+725
+],
+[
+1212,
+803
+]
+],
+"RL": [
+[
+948,
+610
+],
+[
+1090,
+680
+],
+[
+962,
+860
+]
+],
+"LL": [
+[
+975,
+620
+],
+[
+1093,
+842
+],
+[
+912,
+815
+]
+],
+"axe": {
+"butt": [
+1058,
+788
+],
+"head": [
+1574,
+781
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.42,
+"L": 0.28
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"168": {
+"RA": [
+[
+1159.0,
+594.0
+],
+[
+1134.4,
+769.2
+],
+[
+1223.2,
+788.0
+]
+],
+"LA": [
+[
+1204.0,
+625.0
+],
+[
+1246.2,
+719.0
+],
+[
+1210.8,
+801.2
+]
+],
+"RL": [
+[
+940.2,
+626.2
+],
+[
+1093.6,
+683.6
+],
+[
+962.0,
+861.8
+]
+],
+"LL": [
+[
+969.0,
+638.0
+],
+[
+1094.2,
+839.6
+],
+[
+915.6,
+818.0
+]
+],
+"axe": {
+"butt": [
+1055.0,
+788.6
+],
+"head": [
+1568.0,
+781.0
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.414,
+"L": 0.28
+},
+"yaw": {
+"pelvis": 90.0,
+"chest": 83.0
+},
+"depth": {
+"RA": [
+0.2,
+0.0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0.0,
+-0.2
+],
+"T": 0.0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "between 165 and 170, checked on overlay. Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"170": {
+"RA": [
+[
+1145,
+590
+],
+[
+1132,
+770
+],
+[
+1222,
+788
+]
+],
+"LA": [
+[
+1200,
+615
+],
+[
+1245,
+715
+],
+[
+1210,
+800
+]
+],
+"RL": [
+[
+935,
+637
+],
+[
+1096,
+686
+],
+[
+962,
+863
+]
+],
+"LL": [
+[
+965,
+650
+],
+[
+1095,
+838
+],
+[
+918,
+820
+]
+],
+"axe": {
+"butt": [
+1053,
+789
+],
+"head": [
+1564,
+781
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.41,
+"L": 0.28
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"175": {
+"RA": [
+[
+1130,
+590
+],
+[
+1130,
+772
+],
+[
+1215,
+788
+]
+],
+"LA": [
+[
+1180,
+615
+],
+[
+1240,
+718
+],
+[
+1205,
+805
+]
+],
+"RL": [
+[
+912,
+647
+],
+[
+1095,
+690
+],
+[
+955,
+863
+]
+],
+"LL": [
+[
+937,
+651
+],
+[
+1088,
+833
+],
+[
+905,
+815
+]
+],
+"axe": {
+"butt": [
+1046,
+786
+],
+"head": [
+1555,
+780
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.43,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"180": {
+"RA": [
+[
+1110,
+600
+],
+[
+1124,
+778
+],
+[
+1208,
+788
+]
+],
+"LA": [
+[
+1160,
+615
+],
+[
+1235,
+702
+],
+[
+1195,
+790
+]
+],
+"RL": [
+[
+885,
+644
+],
+[
+1083,
+687
+],
+[
+952,
+866
+]
+],
+"LL": [
+[
+905,
+650
+],
+[
+1068,
+808
+],
+[
+900,
+815
+]
+],
+"axe": {
+"butt": [
+1048,
+784
+],
+"head": [
+1545,
+781
+],
+"blade": [
+0,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.41,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"185": {
+"RA": [
+[
+1075,
+600
+],
+[
+1113,
+772
+],
+[
+1185,
+778
+]
+],
+"LA": [
+[
+1130,
+605
+],
+[
+1207,
+690
+],
+[
+1165,
+780
+]
+],
+"RL": [
+[
+855,
+641
+],
+[
+1060,
+682
+],
+[
+948,
+868
+]
+],
+"LL": [
+[
+880,
+652
+],
+[
+1052,
+793
+],
+[
+880,
+797
+]
+],
+"axe": {
+"butt": [
+1034,
+757
+],
+"head": [
+1529,
+777
+],
+"blade": [
+-0.04,
+1
+],
+"depth": 0.73,
+"conf": 0.65
+},
+"grip": {
+"R": 0.38,
+"L": 0.26
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"188": {
+"RA": [
+[
+1050,
+580
+],
+[
+1093,
+743
+],
+[
+1160,
+752
+]
+],
+"LA": [
+[
+1100,
+585
+],
+[
+1176,
+665
+],
+[
+1135,
+752
+]
+],
+"RL": [
+[
+840,
+629
+],
+[
+1038,
+662
+],
+[
+944,
+867
+]
+],
+"LL": [
+[
+861,
+650
+],
+[
+1043,
+788
+],
+[
+870,
+797
+]
+],
+"axe": {
+"butt": [
+998,
+713
+],
+"head": [
+1523,
+774
+],
+"blade": [
+-0.12,
+0.99
+],
+"depth": 0.72,
+"conf": 0.65
+},
+"grip": {
+"R": 0.39,
+"L": 0.27
+},
+"yaw": {
+"pelvis": 90,
+"chest": 83
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"189": {
+"RA": [
+[
+1033.9,
+564.95
+],
+[
+1082.15,
+720.25
+],
+[
+1149.5,
+733.8
+]
+],
+"LA": [
+[
+1086.0,
+571.0
+],
+[
+1159.9,
+656.25
+],
+[
+1122.75,
+746.05
+]
+],
+"RL": [
+[
+838.25,
+619.9
+],
+[
+1026.45,
+657.1
+],
+[
+944.35,
+868.05
+]
+],
+"LL": [
+[
+859.95,
+640.55
+],
+[
+1037.75,
+784.5
+],
+[
+869.3,
+797.0
+]
+],
+"axe": {
+"butt": [
+988.2,
+685.35
+],
+"head": [
+1523.35,
+771.55
+],
+"blade": [
+-0.159,
+0.983
+],
+"depth": 0.71,
+"conf": 0.65
+},
+"grip": {
+"R": 0.383,
+"L": 0.258
+},
+"yaw": {
+"pelvis": 90.0,
+"chest": 83.7
+},
+"depth": {
+"RA": [
+0.2,
+0.0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0.0,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "between 188 and 191, checked on overlay. Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"191": {
+"RA": [
+[
+1004,
+537
+],
+[
+1062,
+678
+],
+[
+1130,
+700
+]
+],
+"LA": [
+[
+1060,
+545
+],
+[
+1130,
+640
+],
+[
+1100,
+735
+]
+],
+"RL": [
+[
+835,
+603
+],
+[
+1005,
+648
+],
+[
+945,
+870
+]
+],
+"LL": [
+[
+858,
+623
+],
+[
+1028,
+778
+],
+[
+868,
+797
+]
+],
+"axe": {
+"butt": [
+970,
+634
+],
+"head": [
+1524,
+767
+],
+"blade": [
+-0.23,
+0.97
+],
+"depth": 0.69,
+"conf": 0.65
+},
+"grip": {
+"R": 0.37,
+"L": 0.235
+},
+"yaw": {
+"pelvis": 90,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"192": {
+"RA": [
+[
+995,
+516
+],
+[
+1058,
+640
+],
+[
+1130,
+680
+]
+],
+"LA": [
+[
+1050,
+530
+],
+[
+1110,
+620
+],
+[
+1090,
+705
+]
+],
+"RL": [
+[
+834,
+598
+],
+[
+1000,
+640
+],
+[
+945,
+865
+]
+],
+"LL": [
+[
+854,
+614
+],
+[
+1022,
+775
+],
+[
+868,
+797
+]
+],
+"axe": {
+"butt": [
+970,
+621
+],
+"head": [
+1532,
+767
+],
+"blade": [
+-0.25,
+0.97
+],
+"depth": 0.68,
+"conf": 0.65
+},
+"grip": {
+"R": 0.365,
+"L": 0.23
+},
+"yaw": {
+"pelvis": 90,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"194": {
+"RA": [
+[
+985,
+470
+],
+[
+1036,
+565
+],
+[
+1108,
+630
+]
+],
+"LA": [
+[
+1037,
+501
+],
+[
+1085,
+600
+],
+[
+1085,
+670
+]
+],
+"RL": [
+[
+829,
+578
+],
+[
+980,
+648
+],
+[
+951,
+858
+]
+],
+"LL": [
+[
+859,
+596
+],
+[
+1008,
+763
+],
+[
+866,
+805
+]
+],
+"axe": {
+"butt": [
+972,
+570
+],
+"head": [
+1539,
+759
+],
+"blade": [
+-0.32,
+0.95
+],
+"depth": 0.64,
+"conf": 0.65
+},
+"grip": {
+"R": 0.32,
+"L": 0.2
+},
+"yaw": {
+"pelvis": 90,
+"chest": 88
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+0.2,
+-0.1
+],
+"LL": [
+0,
+-0.2
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.45,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "LA still holding, begins to open. Butt hidden behind RL shin (position from foreshortened length). LL kneels: its spiked kneecap shows in front of the RL shin just above the floor, heel raised behind RL calf. LA shoulder/elbow behind head and RA: elbow taken from the big gauntlet bulge right of the grip, hand from the spiked knuckles under the shaft."
+},
+"195": {
+"RA": [
+[
+985,
+450
+],
+[
+1031,
+528
+],
+[
+1102,
+585
+]
+],
+"LA": [
+[
+1047,
+487
+],
+[
+1070,
+600
+],
+[
+1092,
+660
+]
+],
+"LL": [
+[
+866,
+590
+],
+[
+1003,
+758
+],
+[
+866,
+812
+]
+],
+"axe": {
+"butt": [
+958,
+554
+],
+"head": [
+1543,
+754
+],
+"blade": [
+-0.33,
+0.94
+],
+"depth": 0.61,
+"conf": 0.9
+},
+"grip": {
+"R": 0.32,
+"L": null
+},
+"yaw": {
+"pelvis": 88,
+"chest": 88
+},
+"depth": {
+"RA": [
+0.5,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.55,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA fingers opening, last contact around 194/195. "
+},
+"196": {
+"RA": [
+[
+985,
+425
+],
+[
+1030,
+492
+],
+[
+1095,
+558
+]
+],
+"LA": [
+[
+1040,
+478
+],
+[
+1045,
+600
+],
+[
+1098,
+652
+]
+],
+"LL": [
+[
+871,
+583
+],
+[
+1000,
+748
+],
+[
+870,
+825
+]
+],
+"axe": {
+"butt": [
+941,
+520
+],
+"head": [
+1543,
+760
+],
+"blade": [
+-0.37,
+0.93
+],
+"depth": 0.55,
+"conf": 0.9
+},
+"grip": {
+"R": 0.3,
+"L": null
+},
+"yaw": {
+"pelvis": 88,
+"chest": 88
+},
+"depth": {
+"RA": [
+0.5,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.65,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. "
+},
+"197": {
+"RA": [
+[
+975,
+385
+],
+[
+1015,
+408
+],
+[
+1052,
+480
+]
+],
+"LA": [
+[
+1030,
+455
+],
+[
+1050,
+612
+],
+[
+1115,
+652
+]
+],
+"LL": [
+[
+874,
+567
+],
+[
+1000,
+725
+],
+[
+868,
+830
+]
+],
+"axe": {
+"butt": [
+911,
+453
+],
+"head": [
+1543,
+757
+],
+"blade": [
+-0.43,
+0.9
+],
+"depth": 0.45,
+"conf": 0.9
+},
+"grip": {
+"R": 0.26,
+"L": null
+},
+"yaw": {
+"pelvis": 88,
+"chest": 88
+},
+"depth": {
+"RA": [
+0.5,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. "
+},
+"199": {
+"RA": [
+[
+962,
+345
+],
+[
+995,
+375
+],
+[
+1035,
+452
+]
+],
+"LA": [
+[
+1025,
+446
+],
+[
+1055,
+605
+],
+[
+1118,
+660
+]
+],
+"LL": [
+[
+890,
+535
+],
+[
+1000,
+715
+],
+[
+872,
+828
+]
+],
+"axe": {
+"butt": [
+893.2,
+424.8
+],
+"head": [
+1543.0,
+754.4
+],
+"blade": [
+-0.45,
+0.89
+],
+"depth": 0.35,
+"conf": 0.9
+},
+"grip": {
+"R": 0.24,
+"L": null
+},
+"yaw": {
+"pelvis": 85,
+"chest": 88
+},
+"depth": {
+"RA": [
+0.7,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. "
+},
+"201": {
+"RA": [
+[
+955,
+300
+],
+[
+982,
+325
+],
+[
+985,
+400
+]
+],
+"LA": [
+[
+1020,
+415
+],
+[
+1062,
+585
+],
+[
+1125,
+650
+]
+],
+"LL": [
+[
+888,
+535
+],
+[
+1012,
+705
+],
+[
+885,
+828
+]
+],
+"axe": {
+"butt": [
+859.4,
+377.0
+],
+"head": [
+1520.0,
+761.6
+],
+"blade": [
+-0.5,
+0.87
+],
+"depth": 0.2,
+"conf": 0.9
+},
+"grip": {
+"R": 0.19,
+"L": null
+},
+"yaw": {
+"pelvis": 82,
+"chest": 85
+},
+"depth": {
+"RA": [
+0.7,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.1,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.6,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. "
+},
+"202": {
+"RA": [
+[
+950,
+280
+],
+[
+966,
+300
+],
+[
+970,
+378
+]
+],
+"LA": [
+[
+1026,
+405
+],
+[
+1072,
+582
+],
+[
+1125,
+645
+]
+],
+"LL": [
+[
+885,
+528
+],
+[
+1010,
+700
+],
+[
+905,
+833
+]
+],
+"axe": {
+"butt": [
+841.0,
+358.6
+],
+"head": [
+1510.0,
+743.2
+],
+"blade": [
+-0.5,
+0.87
+],
+"depth": 0.15,
+"conf": 0.9
+},
+"grip": {
+"R": 0.2,
+"L": null
+},
+"yaw": {
+"pelvis": 80,
+"chest": 82
+},
+"depth": {
+"RA": [
+0.7,
+-0.1
+],
+"LA": [
+-0.1,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.1,
+-0.3
+],
+"T": 0
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.55,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. "
+},
+"204": {
+"RA": [
+[
+960,
+285
+],
+[
+952,
+290
+],
+[
+946,
+362
+]
+],
+"LA": [
+[
+1055,
+430
+],
+[
+1090,
+580
+],
+[
+1130,
+640
+]
+],
+"LL": [
+[
+910,
+511
+],
+[
+1025,
+690
+],
+[
+970,
+832
+]
+],
+"axe": {
+"butt": [
+808.0,
+339.0
+],
+"head": [
+1478.0,
+730.0
+],
+"blade": [
+-0.5,
+0.87
+],
+"depth": 0.1,
+"conf": 0.9
+},
+"grip": {
+"R": 0.215,
+"L": null
+},
+"yaw": {
+"pelvis": 75,
+"chest": 70
+},
+"depth": {
+"RA": [
+0.7,
+-0.1
+],
+"LA": [
+0,
+0.2
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.2,
+-0.3
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.5,
+"T": 0.8
+},
+"note": "LA has let go, open hand hanging below the shaft. LL foot hidden behind RL."
+},
+"205": {
+"RA": [
+[
+960,
+290
+],
+[
+904,
+298
+],
+[
+896,
+368
+]
+],
+"LA": [
+[
+1070,
+440
+],
+[
+1082,
+560
+],
+[
+1110,
+612
+]
+],
+"LL": [
+[
+975,
+531
+],
+[
+1035,
+705
+],
+[
+1040,
+835
+]
+],
+"axe": {
+"butt": [
+765.0,
+347.0
+],
+"head": [
+1392.0,
+750.0
+],
+"blade": [
+-0.54,
+0.84
+],
+"depth": 0.27,
+"conf": 0.9
+},
+"grip": {
+"R": 0.22,
+"L": 0.58
+},
+"yaw": {
+"pelvis": 65,
+"chest": 55
+},
+"depth": {
+"RA": [
+0.5,
+-0.1
+],
+"LA": [
+0.3,
+0.3
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.3,
+-0.4
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.7,
+"T": 0.8
+},
+"note": "LA re-grips: palm meets the shaft just below the purple wrap."
+},
+"206": {
+"RA": [
+[
+950,
+290
+],
+[
+888,
+298
+],
+[
+876,
+368
+]
+],
+"LL": [
+[
+985,
+530
+],
+[
+1062,
+700
+],
+[
+1075,
+838
+]
+],
+"axe": {
+"butt": [
+730.0,
+347.0
+],
+"head": [
+1360.0,
+717.0
+],
+"blade": [
+-0.5,
+0.86
+],
+"depth": 0.33,
+"conf": 0.9
+},
+"grip": {
+"R": 0.23,
+"L": 0.59
+},
+"yaw": {
+"pelvis": 58,
+"chest": 45
+},
+"depth": {
+"RA": [
+0.3,
+0
+],
+"LA": [
+0.3,
+0.6
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.4,
+-0.5
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.6,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA forearm points at camera."
+},
+"208": {
+"RA": [
+[
+940,
+275
+],
+[
+832,
+288
+],
+[
+816,
+362
+]
+],
+"LA": [
+[
+1097,
+415
+],
+[
+1128,
+555
+],
+[
+1062,
+566
+]
+],
+"LL": [
+[
+1020,
+530
+],
+[
+1080,
+695
+],
+[
+1105,
+830
+]
+],
+"axe": {
+"butt": [
+710.0,
+378.0
+],
+"head": [
+1285.0,
+642.0
+],
+"blade": [
+-0.41,
+0.91
+],
+"depth": 0.58,
+"conf": 0.9
+},
+"grip": {
+"R": 0.15,
+"L": 0.61
+},
+"yaw": {
+"pelvis": 45,
+"chest": 30
+},
+"depth": {
+"RA": [
+-0.1,
+0.1
+],
+"LA": [
+0.4,
+0.3
+],
+"RL": [
+0.2,
+0
+],
+"LL": [
+0.5,
+-0.6
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": ""
+},
+"209": {
+"RA": [
+[
+955,
+272
+],
+[
+830,
+295
+],
+[
+792,
+366
+]
+],
+"LA": [
+[
+1116,
+392
+],
+[
+1137,
+532
+],
+[
+1064,
+535
+]
+],
+"LL": [
+[
+1045,
+523
+],
+[
+1102,
+683
+],
+[
+1128,
+828
+]
+],
+"axe": {
+"butt": [
+692,
+396
+],
+"head": [
+1245,
+574
+],
+"blade": [
+-0.31,
+0.95
+],
+"depth": 0.67,
+"conf": 0.9
+},
+"grip": {
+"R": 0.16,
+"L": 0.59
+},
+"yaw": {
+"pelvis": 35,
+"chest": 18
+},
+"depth": {
+"RA": [
+-0.2,
+0.1
+],
+"LA": [
+0.5,
+0.3
+],
+"RL": [
+0.2,
+0
+],
+"LL": [
+0.5,
+-0.6
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "209 and 210 are the same picture; LL foot just off or grazing the floor"
+},
+"210": {
+"RA": [
+[
+955,
+272
+],
+[
+830,
+295
+],
+[
+792,
+366
+]
+],
+"LA": [
+[
+1116,
+392
+],
+[
+1137,
+532
+],
+[
+1064,
+535
+]
+],
+"LL": [
+[
+1045,
+523
+],
+[
+1102,
+683
+],
+[
+1128,
+828
+]
+],
+"axe": {
+"butt": [
+692,
+396
+],
+"head": [
+1245,
+574
+],
+"blade": [
+-0.31,
+0.95
+],
+"depth": 0.67,
+"conf": 0.9
+},
+"grip": {
+"R": 0.16,
+"L": 0.59
+},
+"yaw": {
+"pelvis": 35,
+"chest": 18
+},
+"depth": {
+"RA": [
+-0.2,
+0.1
+],
+"LA": [
+0.5,
+0.3
+],
+"RL": [
+0.2,
+0
+],
+"LL": [
+0.5,
+-0.6
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "209 and 210 are the same picture; LL foot just off or grazing the floor"
+},
+"211": {
+"RA": [
+[
+975,
+277
+],
+[
+852,
+298
+],
+[
+802,
+376
+]
+],
+"LA": [
+[
+1130,
+395
+],
+[
+1110,
+535
+],
+[
+1000,
+478
+]
+],
+"LL": [
+[
+1060,
+518
+],
+[
+1145,
+660
+],
+[
+1168,
+822
+]
+],
+"axe": {
+"butt": [
+690,
+412
+],
+"head": [
+1160,
+437
+],
+"blade": [
+-0.05,
+0.9
+],
+"depth": 0.8,
+"conf": 0.9
+},
+"grip": {
+"R": 0.17,
+"L": 0.56
+},
+"yaw": {
+"pelvis": 25,
+"chest": 10
+},
+"depth": {
+"RA": [
+-0.2,
+0.1
+],
+"LA": [
+0.6,
+0.3
+],
+"RL": [
+0.2,
+0
+],
+"LL": [
+0.4,
+-0.5
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.55,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "LA elbow hidden behind the blade"
+},
+"212": {
+"RA": [
+[
+975,
+285
+],
+[
+857,
+302
+],
+[
+797,
+362
+]
+],
+"LA": [
+[
+1145,
+405
+],
+[
+1072,
+500
+],
+[
+985,
+440
+]
+],
+"LL": [
+[
+1067,
+518
+],
+[
+1170,
+660
+],
+[
+1190,
+825
+]
+],
+"axe": {
+"butt": [
+672,
+416
+],
+"head": [
+1130,
+358
+],
+"blade": [
+0.05,
+0.45
+],
+"depth": 0.8,
+"conf": 0.85
+},
+"grip": {
+"R": 0.18,
+"L": 0.57
+},
+"yaw": {
+"pelvis": 18,
+"chest": 5
+},
+"depth": {
+"RA": [
+-0.2,
+0.1
+],
+"LA": [
+0.7,
+0.2
+],
+"RL": [
+0.2,
+0
+],
+"LL": [
+0.3,
+-0.4
+],
+"T": 0.05
+},
+"plant": "R",
+"conf": {
+"RA": 0.7,
+"LA": 0.65,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "blade foreshortened: edge swings toward the camera between 211 and 214"
+},
+"214": {
+"RA": [
+[
+985,
+300
+],
+[
+868,
+364
+],
+[
+798,
+357
+]
+],
+"LA": [
+[
+1160,
+385
+],
+[
+1000,
+403
+],
+[
+932,
+322
+]
+],
+"LL": [
+[
+1090,
+524
+],
+[
+1213,
+660
+],
+[
+1248,
+828
+]
+],
+"axe": {
+"butt": [
+690,
+430
+],
+"head": [
+1080,
+193
+],
+"blade": [
+-0.52,
+-0.85
+],
+"depth": 0.81,
+"conf": 0.9
+},
+"grip": {
+"R": 0.2,
+"L": 0.54
+},
+"yaw": {
+"pelvis": 12,
+"chest": 8
+},
+"depth": {
+"RA": [
+0,
+0.1
+],
+"LA": [
+0.8,
+0.1
+],
+"RL": [
+0.3,
+0
+],
+"LL": [
+0.2,
+-0.3
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "blade now above the shaft, partly edge-on"
+},
+"215": {
+"RA": [
+[
+992,
+300
+],
+[
+895,
+364
+],
+[
+833,
+342
+]
+],
+"LA": [
+[
+1175,
+375
+],
+[
+1015,
+400
+],
+[
+938,
+308
+]
+],
+"LL": [
+[
+1108,
+523
+],
+[
+1222,
+650
+],
+[
+1262,
+828
+]
+],
+"axe": {
+"butt": [
+693,
+428
+],
+"head": [
+1113,
+89
+],
+"blade": [
+-0.63,
+-0.78
+],
+"depth": 0.72,
+"conf": 0.9
+},
+"grip": {
+"R": 0.22,
+"L": 0.49
+},
+"yaw": {
+"pelvis": 10,
+"chest": 5
+},
+"depth": {
+"RA": [
+0,
+0.1
+],
+"LA": [
+0.8,
+0
+],
+"RL": [
+0.3,
+0
+],
+"LL": [
+0.2,
+-0.3
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": ""
+},
+"217": {
+"LA": [
+[
+1185,
+355
+],
+[
+1020,
+313
+],
+[
+952,
+235
+]
+],
+"RL": [
+[
+1018,
+539
+],
+[
+1005,
+722
+],
+[
+1008,
+862
+]
+],
+"LL": [
+[
+1133,
+534
+],
+[
+1255,
+675
+],
+[
+1284,
+840
+]
+],
+"axe": {
+"butt": [
+698,
+433
+],
+"head": [
+1175,
+-50
+],
+"blade": [
+-0.71,
+-0.7
+],
+"depth": 0.55,
+"conf": 0.65
+},
+"grip": {
+"R": 0.25,
+"L": 0.47
+},
+"yaw": {
+"pelvis": 10,
+"chest": 0
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. lower blade tip still visible at (990,20)"
+},
+"218": {
+"LA": [
+[
+1195,
+335
+],
+[
+1040,
+300
+],
+[
+958,
+220
+]
+],
+"RL": [
+[
+1033,
+550
+],
+[
+1012,
+742
+],
+[
+1008,
+866
+]
+],
+"LL": [
+[
+1143,
+549
+],
+[
+1262,
+694
+],
+[
+1292,
+850
+]
+],
+"axe": {
+"butt": [
+702,
+436
+],
+"head": [
+1212,
+-100
+],
+"blade": [
+-0.73,
+-0.69
+],
+"depth": 0.5,
+"conf": 0.6
+},
+"grip": {
+"R": 0.22,
+"L": 0.45
+},
+"yaw": {
+"pelvis": 8,
+"chest": -3
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. "
+},
+"220": {
+"LA": [
+[
+1205,
+325
+],
+[
+1080,
+305
+],
+[
+985,
+237
+]
+],
+"RL": [
+[
+1059,
+575
+],
+[
+1038,
+752
+],
+[
+1005,
+870
+]
+],
+"LL": [
+[
+1170,
+572
+],
+[
+1305,
+722
+],
+[
+1316,
+855
+]
+],
+"axe": {
+"butt": [
+702,
+425
+],
+"head": [
+1238,
+-85
+],
+"blade": [
+-0.69,
+-0.72
+],
+"depth": 0.5,
+"conf": 0.55
+},
+"grip": {
+"R": 0.245,
+"L": 0.47
+},
+"yaw": {
+"pelvis": 6,
+"chest": -8
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. "
+},
+"221": {
+"LA": [
+[
+1208.5,
+325.0
+],
+[
+1090.0,
+312.5
+],
+[
+996.0,
+244.0
+]
+],
+"RL": [
+[
+1072.0,
+581.5
+],
+[
+1043.0,
+754.0
+],
+[
+1002.5,
+870.0
+]
+],
+"LL": [
+[
+1178.5,
+580.5
+],
+[
+1320.0,
+732.0
+],
+[
+1324.0,
+856.5
+]
+],
+"axe": {
+"butt": [
+704.5,
+417.0
+],
+"head": [
+1258.0,
+-81.0
+],
+"blade": [
+-0.67,
+-0.74
+],
+"depth": 0.475,
+"conf": 0.525
+},
+"grip": {
+"R": 0.237,
+"L": 0.47
+},
+"yaw": {
+"pelvis": 5.5,
+"chest": -10.0
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "between 220 and 222, checked on overlay. Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. "
+},
+"222": {
+"LA": [
+[
+1212,
+325
+],
+[
+1100,
+320
+],
+[
+1007,
+251
+]
+],
+"RL": [
+[
+1085,
+588
+],
+[
+1048,
+756
+],
+[
+1000,
+870
+]
+],
+"LL": [
+[
+1187,
+589
+],
+[
+1335,
+742
+],
+[
+1332,
+858
+]
+],
+"axe": {
+"butt": [
+707,
+409
+],
+"head": [
+1278,
+-77
+],
+"blade": [
+-0.65,
+-0.76
+],
+"depth": 0.45,
+"conf": 0.5
+},
+"grip": {
+"R": 0.23,
+"L": 0.47
+},
+"yaw": {
+"pelvis": 5,
+"chest": -12
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. "
+},
+"224": {
+"LA": [
+[
+1235,
+318
+],
+[
+1112,
+385
+],
+[
+1020,
+291
+]
+],
+"RL": [
+[
+1105,
+590
+],
+[
+1032,
+747
+],
+[
+975,
+868
+]
+],
+"LL": [
+[
+1205,
+590
+],
+[
+1340,
+735
+],
+[
+1342,
+858
+]
+],
+"axe": {
+"butt": [
+711,
+379
+],
+"head": [
+1382,
+-93
+],
+"blade": [
+-0.57,
+-0.82
+],
+"depth": 0.4,
+"conf": 0.5
+},
+"grip": {
+"R": 0.195,
+"L": 0.39
+},
+"yaw": {
+"pelvis": 3,
+"chest": -18
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. LA only cradles the shaft, fingers open."
+},
+"227": {
+"LA": [
+[
+1235,
+318
+],
+[
+1112,
+385
+],
+[
+1020,
+291
+]
+],
+"RL": [
+[
+1105,
+590
+],
+[
+1032,
+747
+],
+[
+975,
+868
+]
+],
+"LL": [
+[
+1205,
+590
+],
+[
+1340,
+735
+],
+[
+1342,
+858
+]
+],
+"axe": {
+"butt": [
+711,
+379
+],
+"head": [
+1382,
+-93
+],
+"blade": [
+-0.57,
+-0.82
+],
+"depth": 0.4,
+"conf": 0.5
+},
+"grip": {
+"R": 0.195,
+"L": 0.39
+},
+"yaw": {
+"pelvis": 3,
+"chest": -18
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. LA only cradles the shaft, fingers open."
+},
+"228": {
+"LA": [
+[
+1235,
+318
+],
+[
+1112,
+385
+],
+[
+1020,
+291
+]
+],
+"RL": [
+[
+1105,
+590
+],
+[
+1032,
+747
+],
+[
+975,
+868
+]
+],
+"LL": [
+[
+1205,
+590
+],
+[
+1340,
+735
+],
+[
+1342,
+858
+]
+],
+"axe": {
+"butt": [
+711,
+379
+],
+"head": [
+1382,
+-93
+],
+"blade": [
+-0.57,
+-0.82
+],
+"depth": 0.4,
+"conf": 0.5
+},
+"grip": {
+"R": 0.195,
+"L": 0.39
+},
+"yaw": {
+"pelvis": 3,
+"chest": -18
+},
+"depth": {
+"RA": [
+0.1,
+0.1
+],
+"LA": [
+0.8,
+-0.1
+],
+"RL": [
+0.3,
+-0.2
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.05
+},
+"plant": "RL",
+"conf": {
+"RA": 0.7,
+"LA": 0.7,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.8
+},
+"note": "Axe head outside the picture: head extrapolated from the shaft line and the purple wrap position; blade side assumed unchanged. LA only cradles the shaft, fingers open."
+}
+}

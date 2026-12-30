@@ -1,0 +1,3524 @@
+{
+"76": {
+"RA": [
+[
+825,
+405
+],
+[
+903,
+405
+],
+[
+862,
+472
+]
+],
+"axe": {
+"butt": [
+945,
+430
+],
+"head": [
+430,
+710
+],
+"blade": [
+0.48,
+0.88
+],
+"depth": 0.3,
+"conf": 0.9
+},
+"grip": {
+"R": 0.17,
+"L": 0.79
+},
+"yaw": {
+"pelvis": -75,
+"chest": -105
+},
+"depth": {
+"RA": [
+-0.2,
+-0.2
+],
+"LA": [
+0.2,
+-0.1
+],
+"RL": [
+-0.2,
+0
+],
+"LL": [
+0.1,
+-0.1
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.45,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand hidden behind hood/shoulder; R elbow placed on the visible band and spike, wrist on the shaft line near the butt. L palm cradles shaft with open fingers. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end.",
+"LA": [
+[
+800,
+565
+],
+[
+640,
+640
+],
+[
+565,
+625
+]
+]
+},
+"77": {
+"RA": [
+[
+828,
+408
+],
+[
+905,
+402
+],
+[
+864,
+473
+]
+],
+"axe": {
+"butt": [
+945,
+435
+],
+"head": [
+425,
+705
+],
+"blade": [
+0.48,
+0.88
+],
+"depth": 0.3,
+"conf": 0.85
+},
+"grip": {
+"R": 0.17,
+"L": 0.79
+},
+"yaw": {
+"pelvis": -75,
+"chest": -103
+},
+"depth": {
+"RA": [
+-0.2,
+-0.2
+],
+"LA": [
+0.2,
+-0.1
+],
+"RL": [
+-0.2,
+0
+],
+"LL": [
+0.1,
+-0.1
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.45,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand hidden behind hood/shoulder; R elbow placed on the visible band and spike, wrist on the shaft line near the butt. L palm cradles shaft with open fingers. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end.",
+"LA": [
+[
+805,
+565
+],
+[
+640,
+640
+],
+[
+568,
+620
+]
+]
+},
+"78": {
+"RA": [
+[
+828,
+410
+],
+[
+908,
+402
+],
+[
+862,
+478
+]
+],
+"axe": {
+"butt": [
+945,
+443
+],
+"head": [
+430,
+705
+],
+"blade": [
+0.48,
+0.88
+],
+"depth": 0.3,
+"conf": 0.9
+},
+"grip": {
+"R": 0.17,
+"L": 0.79
+},
+"yaw": {
+"pelvis": -75,
+"chest": -100
+},
+"depth": {
+"RA": [
+-0.2,
+-0.1
+],
+"LA": [
+0.2,
+-0.1
+],
+"RL": [
+-0.2,
+0
+],
+"LL": [
+0.1,
+-0.1
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.45,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand hidden behind hood/shoulder; R elbow placed on the visible band and spike, wrist on the shaft line near the butt. L palm cradles shaft with open fingers. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end.",
+"LA": [
+[
+812,
+565
+],
+[
+650,
+635
+],
+[
+568,
+615
+]
+]
+},
+"79": {
+"RA": [
+[
+835,
+418
+],
+[
+905,
+415
+],
+[
+845,
+480
+]
+],
+"T": [
+[
+765,
+440
+],
+[
+822,
+475
+],
+[
+843,
+644
+]
+],
+"axe": {
+"butt": [
+925,
+440
+],
+"head": [
+422,
+707
+],
+"blade": [
+0.48,
+0.88
+],
+"depth": 0.25,
+"conf": 0.8
+},
+"grip": {
+"R": 0.17,
+"L": 0.78
+},
+"yaw": {
+"pelvis": -72,
+"chest": -97
+},
+"depth": {
+"RA": [
+-0.1,
+-0.1
+],
+"LA": [
+0.2,
+-0.1
+],
+"RL": [
+-0.2,
+0
+],
+"LL": [
+0.1,
+-0.1
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.45,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand hidden behind hood/shoulder; R elbow placed on the visible band and spike, wrist on the shaft line near the butt. L palm cradles shaft with open fingers. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end.",
+"LA": [
+[
+835,
+575
+],
+[
+645,
+635
+],
+[
+560,
+620
+]
+]
+},
+"80": {
+"RA": [
+[
+838,
+422
+],
+[
+890,
+425
+],
+[
+808,
+472
+]
+],
+"T": [
+[
+770,
+450
+],
+[
+828,
+482
+],
+[
+836,
+631
+]
+],
+"axe": {
+"butt": [
+882,
+437
+],
+"head": [
+415,
+703
+],
+"blade": [
+0.45,
+0.89
+],
+"depth": 0.1,
+"conf": 0.75
+},
+"grip": {
+"R": 0.17,
+"L": 0.76
+},
+"yaw": {
+"pelvis": -70,
+"chest": -90
+},
+"depth": {
+"RA": [
+0,
+0.1
+],
+"LA": [
+0.2,
+-0.1
+],
+"RL": [
+-0.1,
+0
+],
+"LL": [
+0.1,
+-0.1
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.4,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Butt and R hand hidden behind the hood: butt extrapolated along visible shaft with length between 79 and 82. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end.",
+"LA": [
+[
+850,
+580
+],
+[
+645,
+625
+],
+[
+560,
+610
+]
+]
+},
+"82": {
+"axe": {
+"butt": [
+794,
+407
+],
+"head": [
+395,
+703
+],
+"blade": [
+0.4,
+0.92
+],
+"depth": -0.2,
+"conf": 0.95
+},
+"grip": {
+"R": 0.18,
+"L": 0.62
+},
+"yaw": {
+"pelvis": -60,
+"chest": -45
+},
+"depth": {
+"RA": [
+0.3,
+0.3
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Butt disc visible, so butt end nearer camera from here. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end. Axe depth uncertain here: short on-screen length suggests strong foreshortening (up to 0.6), but the grip-wrap position on the shaft suggests near 0."
+},
+"83": {
+"axe": {
+"butt": [
+763,
+390
+],
+"head": [
+400,
+708
+],
+"blade": [
+0.4,
+0.92
+],
+"depth": -0.25,
+"conf": 0.95
+},
+"grip": {
+"R": 0.27,
+"L": null
+},
+"yaw": {
+"pelvis": -55,
+"chest": -30
+},
+"depth": {
+"RA": [
+0.3,
+0.3
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L fingers just leaving the shaft. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end. Axe depth uncertain here: short on-screen length suggests strong foreshortening (up to 0.6), but the grip-wrap position on the shaft suggests near 0."
+},
+"84": {
+"axe": {
+"butt": [
+753,
+371
+],
+"head": [
+414,
+717
+],
+"blade": [
+0.38,
+0.92
+],
+"depth": -0.3,
+"conf": 0.95
+},
+"grip": {
+"R": 0.35,
+"L": null
+},
+"yaw": {
+"pelvis": -50,
+"chest": -20
+},
+"depth": {
+"RA": [
+0.3,
+0.2
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.2,
+-0.2
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L hand clearly open in front of the body, off the shaft; R holds alone. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end. Axe depth uncertain here: short on-screen length suggests strong foreshortening (up to 0.6), but the grip-wrap position on the shaft suggests near 0."
+},
+"86": {
+"RA": [
+[
+814,
+418
+],
+[
+665,
+470
+],
+[
+628,
+548
+]
+],
+"axe": {
+"butt": [
+807,
+439
+],
+"head": [
+395,
+713
+],
+"blade": [
+0.45,
+0.89
+],
+"depth": -0.25,
+"conf": 0.95
+},
+"grip": {
+"R": 0.41,
+"L": 0.24
+},
+"yaw": {
+"pelvis": -25,
+"chest": 15
+},
+"depth": {
+"RA": [
+0.2,
+0.3
+],
+"LA": [
+0.3,
+0.3
+],
+"RL": [
+0.1,
+0
+],
+"LL": [
+0.3,
+-0.2
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L gauntlet back over the shaft near the butt; R has slid down. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end. Axe depth uncertain here: short on-screen length suggests strong foreshortening (up to 0.6), but the grip-wrap position on the shaft suggests near 0."
+},
+"88": {
+"RA": [
+[
+809,
+402
+],
+[
+658,
+475
+],
+[
+692,
+545
+]
+],
+"LA": [
+[
+975,
+450
+],
+[
+995,
+565
+],
+[
+885,
+490
+]
+],
+"axe": {
+"butt": [
+948,
+445
+],
+"head": [
+373,
+743
+],
+"blade": [
+0.45,
+0.89
+],
+"depth": 0.1,
+"conf": 0.95
+},
+"grip": {
+"R": 0.44,
+"L": 0.14
+},
+"yaw": {
+"pelvis": -15,
+"chest": -5
+},
+"depth": {
+"RA": [
+0.1,
+0.4
+],
+"LA": [
+0.3,
+0.5
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.4,
+-0.4
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Both hands on. L elbow is the big cuff at (995,570). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"89": {
+"RA": [
+[
+804,
+379
+],
+[
+697,
+462
+],
+[
+738,
+525
+]
+],
+"LL": [
+[
+830,
+600
+],
+[
+890,
+735
+],
+[
+898,
+825
+]
+],
+"axe": {
+"butt": [
+1020,
+389
+],
+"head": [
+438,
+732
+],
+"blade": [
+0.45,
+0.89
+],
+"depth": 0.2,
+"conf": 0.95
+},
+"grip": {
+"R": 0.46,
+"L": 0.13
+},
+"yaw": {
+"pelvis": -10,
+"chest": 0
+},
+"depth": {
+"RA": [
+0.1,
+0.4
+],
+"LA": [
+0.3,
+0.5
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.3,
+-0.3
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Existing L knee and ankle were collapsed onto one point. L shoulder hidden behind forearm. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"90": {
+"RA": [
+[
+800,
+355
+],
+[
+700,
+440
+],
+[
+760,
+495
+]
+],
+"LA": [
+[
+955,
+395
+],
+[
+1085,
+435
+],
+[
+1045,
+370
+]
+],
+"LL": [
+[
+842,
+572
+],
+[
+880,
+715
+],
+[
+885,
+825
+]
+],
+"T": [
+[
+945,
+310
+],
+[
+885,
+385
+],
+[
+797,
+553
+]
+],
+"axe": {
+"butt": [
+1094,
+296
+],
+"head": [
+541,
+713
+],
+"blade": [
+0.5,
+0.87
+],
+"depth": 0.3,
+"conf": 0.95
+},
+"grip": {
+"R": 0.53,
+"L": 0.15
+},
+"yaw": {
+"pelvis": -5,
+"chest": 12
+},
+"depth": {
+"RA": [
+0.1,
+0.4
+],
+"LA": [
+0.3,
+0.5
+],
+"RL": [
+0.1,
+-0.1
+],
+"LL": [
+0.1,
+0
+],
+"T": 0.15
+},
+"plant": "RL",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.6,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Held two frames, start of the swing. Blade passes in front of the R boot. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"92": {
+"T": [
+[
+885,
+215
+],
+[
+890,
+300
+],
+[
+877,
+530
+]
+],
+"axe": {
+"butt": [
+1061,
+196
+],
+"head": [
+1385,
+143
+],
+"blade": [
+-0.15,
+-0.99
+],
+"depth": 0.8,
+"conf": 0.8
+},
+"grip": {
+"R": null,
+"L": 0.15
+},
+"yaw": {
+"pelvis": 20,
+"chest": 45
+},
+"depth": {
+"RA": [
+0.4,
+0.2
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+-0.1,
+-0.4
+],
+"LL": [
+0,
+0
+],
+"T": -0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.8,
+"LA": 0.85,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Hit frame. R hand is at (1070,365) by the L elbow, off the shaft. Only 240 px of shaft visible past L fist: strong foreshortening, head nearer camera (large). Butt hidden behind L forearm. Black pieces in the arc are smear, not the axe. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"93": {
+"RA": [
+[
+818,
+300
+],
+[
+900,
+305
+],
+[
+1005,
+287
+]
+],
+"LA": [
+[
+940,
+335
+],
+[
+1008,
+372
+],
+[
+1040,
+280
+]
+],
+"T": [
+[
+785,
+330
+],
+[
+862,
+320
+],
+[
+901,
+510
+]
+],
+"axe": {
+"butt": [
+1000,
+308
+],
+"head": [
+1332,
+5
+],
+"blade": [
+-0.6,
+-0.8
+],
+"depth": 0.6,
+"conf": 0.65
+},
+"grip": {
+"R": null,
+"L": 0.15
+},
+"yaw": {
+"pelvis": 30,
+"chest": 70
+},
+"depth": {
+"RA": [
+0.4,
+0.2
+],
+"LA": [
+0.1,
+0.2
+],
+"RL": [
+-0.1,
+-0.4
+],
+"LL": [
+0,
+0
+],
+"T": -0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.7,
+"LA": 0.5,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Axe head out of picture: neck at the top edge, blade direction inferred between 92 and 95 (only the poll shows, on the right). L arm mostly behind R forearm. R hand close to L wrist, contact uncertain; treated as off. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"95": {
+"RA": [
+[
+850,
+250
+],
+[
+968,
+225
+],
+[
+1015,
+258
+]
+],
+"LA": [
+[
+840,
+365
+],
+[
+910,
+435
+],
+[
+995,
+415
+]
+],
+"T": [
+[
+730,
+340
+],
+[
+825,
+318
+],
+[
+928,
+482
+]
+],
+"axe": {
+"butt": [
+970,
+455
+],
+"head": [
+1212,
+146
+],
+"blade": [
+-0.75,
+-0.66
+],
+"depth": 0.55,
+"conf": 0.75
+},
+"grip": {
+"R": null,
+"L": 0.15
+},
+"yaw": {
+"pelvis": 75,
+"chest": 120
+},
+"depth": {
+"RA": [
+0.2,
+0
+],
+"LA": [
+-0.4,
+0.1
+],
+"RL": [
+0.1,
+-0.5
+],
+"LL": [
+-0.1,
+-0.1
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.8,
+"LA": 0.35,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand open, off the shaft. L arm behind torso; only a bit of L gauntlet shows at (1025,410) by the shaft. Butt hidden, extrapolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"96": {
+"RA": [
+[
+868,
+252
+],
+[
+983,
+235
+],
+[
+1012,
+282
+]
+],
+"LA": [
+[
+828,
+382
+],
+[
+858,
+472
+],
+[
+945,
+460
+]
+],
+"RL": [
+[
+924,
+465
+],
+[
+862,
+562
+],
+[
+697,
+665
+]
+],
+"T": [
+[
+745,
+310
+],
+[
+835,
+315
+],
+[
+935,
+479
+]
+],
+"axe": {
+"butt": [
+893,
+523
+],
+"head": [
+1182,
+178
+],
+"blade": [
+-0.72,
+-0.69
+],
+"depth": 0.1,
+"conf": 0.65
+},
+"grip": {
+"R": null,
+"L": 0.2
+},
+"yaw": {
+"pelvis": 100,
+"chest": 132
+},
+"depth": {
+"RA": [
+0.1,
+-0.1
+],
+"LA": [
+-0.4,
+0
+],
+"RL": [
+0.2,
+-0.4
+],
+"LL": [
+-0.1,
+-0.1
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.8,
+"LA": 0.3,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand open, off the shaft. L arm and lower third of shaft hidden behind torso: L hand and butt interpolated between 95 and 98 along the visible line. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"98": {
+"RA": [
+[
+895,
+257
+],
+[
+995,
+285
+],
+[
+988,
+328
+]
+],
+"LA": [
+[
+825,
+392
+],
+[
+785,
+492
+],
+[
+842,
+528
+]
+],
+"T": [
+[
+770,
+305
+],
+[
+860,
+322
+],
+[
+910,
+514
+]
+],
+"axe": {
+"butt": [
+765,
+590
+],
+"head": [
+1142,
+275
+],
+"blade": [
+-0.5,
+-0.86
+],
+"depth": -0.3,
+"conf": 0.75
+},
+"grip": {
+"R": null,
+"L": 0.25
+},
+"yaw": {
+"pelvis": 135,
+"chest": 152
+},
+"depth": {
+"RA": [
+-0.1,
+0
+],
+"LA": [
+0.1,
+-0.1
+],
+"RL": [
+-0.3,
+0.4
+],
+"LL": [
+-0.1,
+0.1
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.8,
+"LA": 0.65,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand still open at (985,340), off the shaft. L arm now visible on screen left, fist behind the R shin at about (860,520). Butt hidden behind R boot. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"99": {
+"RA": [
+[
+918,
+285
+],
+[
+1005,
+345
+],
+[
+1020,
+395
+]
+],
+"LA": [
+[
+780,
+380
+],
+[
+722,
+497
+],
+[
+808,
+565
+]
+],
+"RL": [
+[
+960,
+500
+],
+[
+1040,
+605
+],
+[
+905,
+662
+]
+],
+"T": [
+[
+760,
+330
+],
+[
+855,
+328
+],
+[
+903,
+524
+]
+],
+"axe": {
+"butt": [
+693,
+640
+],
+"head": [
+1085,
+373
+],
+"blade": [
+0.55,
+0.84
+],
+"depth": -0.5,
+"conf": 0.95
+},
+"grip": {
+"R": null,
+"L": 0.3
+},
+"yaw": {
+"pelvis": 145,
+"chest": 157
+},
+"depth": {
+"RA": [
+-0.2,
+-0.2
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.3,
+0.4
+],
+"LL": [
+-0.1,
+0.2
+],
+"T": 0.1
+},
+"plant": "L",
+"conf": {
+"RA": 0.55,
+"LA": 0.8,
+"RL": 0.7,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Axe rolled about its shaft between 98 and 99: blade now lower right, poll up. R hand hidden behind the hip pouch, probably still off. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"101": {
+"RA": [
+[
+925,
+330
+],
+[
+995,
+445
+],
+[
+960,
+545
+]
+],
+"LA": [
+[
+772,
+380
+],
+[
+692,
+500
+],
+[
+738,
+592
+]
+],
+"RL": [
+[
+950,
+510
+],
+[
+1045,
+615
+],
+[
+1038,
+760
+]
+],
+"T": [
+[
+770,
+325
+],
+[
+833,
+324
+],
+[
+892,
+514
+]
+],
+"axe": {
+"butt": [
+597,
+633
+],
+"head": [
+1068,
+549
+],
+"blade": [
+0.3,
+0.95
+],
+"depth": -0.55,
+"conf": 0.8
+},
+"grip": {
+"R": null,
+"L": 0.3
+},
+"yaw": {
+"pelvis": 150,
+"chest": 165
+},
+"depth": {
+"RA": [
+-0.3,
+-0.3
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.4,
+0.3
+],
+"LL": [
+-0.1,
+0.3
+],
+"T": 0.15
+},
+"plant": "L",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Neck of axe hidden behind R thigh; position set from visible shaft line and dark head at (1100,530). R forearm hidden: existing wrist was on the hip pouch. R hand assumed travelling behind the torso back to the shaft. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"102": {
+"RA": [
+[
+915,
+360
+],
+[
+945,
+465
+],
+[
+855,
+632
+]
+],
+"LA": [
+[
+752,
+395
+],
+[
+674,
+502
+],
+[
+712,
+597
+]
+],
+"T": [
+[
+770,
+345
+],
+[
+823,
+342
+],
+[
+890,
+521
+]
+],
+"axe": {
+"butt": [
+570,
+585
+],
+"head": [
+985,
+690
+],
+"blade": [
+0.05,
+1.0
+],
+"depth": -0.6,
+"conf": 0.75
+},
+"grip": {
+"R": 0.62,
+"L": 0.3
+},
+"yaw": {
+"pelvis": 150,
+"chest": 167
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.3,
+0.1
+],
+"LL": [
+-0.2,
+0.3
+],
+"T": 0.2
+},
+"plant": "RL",
+"conf": {
+"RA": 0.3,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Shaft visible at (830,645) and (950,680), blade tip at (950,770): axe is behind both legs, head hidden behind R shin. R hand fully hidden; regrip time is somewhere in 101..107. Held 3 frames. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"105": {
+"RA": [
+[
+920,
+410
+],
+[
+942,
+520
+],
+[
+832,
+672
+]
+],
+"axe": {
+"butt": [
+575,
+597
+],
+"head": [
+937,
+722
+],
+"blade": [
+-0.05,
+1.0
+],
+"depth": -0.7,
+"conf": 0.8
+},
+"grip": {
+"R": 0.62,
+"L": 0.3
+},
+"yaw": {
+"pelvis": 152,
+"chest": 170
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.3,
+0.1
+],
+"LL": [
+-0.2,
+0.3
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Neck seen between the legs at (930,718), blade below at (920,780). R arm hidden. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"107": {
+"RA": [
+[
+920,
+440
+],
+[
+950,
+551
+],
+[
+835,
+668
+]
+],
+"axe": {
+"butt": [
+573,
+630
+],
+"head": [
+932,
+713
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.7,
+"conf": 0.65
+},
+"grip": {
+"R": 0.64,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 155,
+"chest": 173
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.2,
+0.3
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"108": {
+"RA": [
+[
+928,
+452
+],
+[
+952,
+564
+],
+[
+832,
+664
+]
+],
+"LA": [
+[
+776,
+469
+],
+[
+688,
+535
+],
+[
+664,
+635
+]
+],
+"axe": {
+"butt": [
+573,
+636
+],
+"head": [
+935,
+704
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.7,
+"conf": 0.65
+},
+"grip": {
+"R": 0.63,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 157,
+"chest": 175
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.2,
+0.3
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"109": {
+"RA": [
+[
+936,
+464
+],
+[
+958,
+574
+],
+[
+827,
+662
+]
+],
+"axe": {
+"butt": [
+573,
+641
+],
+"head": [
+938,
+698
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.7,
+"conf": 0.65
+},
+"grip": {
+"R": 0.62,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 160,
+"chest": 178
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.2,
+0.3
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"110": {
+"RA": [
+[
+944,
+478
+],
+[
+964,
+583
+],
+[
+825,
+650
+]
+],
+"LA": [
+[
+786,
+472
+],
+[
+710,
+540
+],
+[
+672,
+638
+]
+],
+"axe": {
+"butt": [
+575,
+647
+],
+"head": [
+945,
+645
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.7,
+"conf": 0.6
+},
+"grip": {
+"R": 0.61,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 163,
+"chest": 180
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.1,
+0.3
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"112": {
+"RA": [
+[
+944,
+487
+],
+[
+958,
+594
+],
+[
+822,
+643
+]
+],
+"LA": [
+[
+790,
+463
+],
+[
+718,
+530
+],
+[
+680,
+635
+]
+],
+"axe": {
+"butt": [
+578,
+645
+],
+"head": [
+955,
+630
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.68,
+"conf": 0.6
+},
+"grip": {
+"R": 0.6,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 167,
+"chest": -177
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.1,
+0.2
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"113": {
+"RA": [
+[
+948,
+490
+],
+[
+954,
+602
+],
+[
+825,
+642
+]
+],
+"LA": [
+[
+792,
+460
+],
+[
+720,
+525
+],
+[
+680,
+632
+]
+],
+"T": [
+[
+865,
+425
+],
+[
+873,
+461
+],
+[
+901,
+652
+]
+],
+"axe": {
+"butt": [
+576,
+643
+],
+"head": [
+960,
+631
+],
+"blade": [
+0.0,
+1.0
+],
+"depth": -0.68,
+"conf": 0.6
+},
+"grip": {
+"R": 0.6,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 170,
+"chest": -175
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.1,
+0.2
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "R hand visible gripping the shaft at the edge of the L thigh; R upper arm hidden behind torso. Axe head hidden behind pelvis/R leg, length interpolated. Existing track drifted from the body 113-115; pose barely changes from 112. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"114": {
+"RA": [
+[
+954,
+491
+],
+[
+957,
+595
+],
+[
+850,
+607
+]
+],
+"LA": [
+[
+803,
+448
+],
+[
+718,
+512
+],
+[
+685,
+605
+]
+],
+"axe": {
+"butt": [
+587,
+626
+],
+"head": [
+985,
+591
+],
+"blade": [
+-0.05,
+1.0
+],
+"depth": -0.65,
+"conf": 0.8
+},
+"grip": {
+"R": 0.62,
+"L": 0.29
+},
+"yaw": {
+"pelvis": 175,
+"chest": -168
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+-0.2,
+0.1
+],
+"LL": [
+-0.1,
+0.2
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Poll of the axe seen at (1008,575) right of the hip: neck just inside it. R arm hidden behind belly. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"115": {
+"RA": [
+[
+958,
+490
+],
+[
+964,
+601
+],
+[
+850,
+600
+]
+],
+"LA": [
+[
+812,
+440
+],
+[
+726,
+485
+],
+[
+690,
+585
+]
+],
+"axe": {
+"butt": [
+589,
+602
+],
+"head": [
+988,
+592
+],
+"blade": [
+-0.1,
+0.99
+],
+"depth": -0.65,
+"conf": 0.8
+},
+"grip": {
+"R": 0.62,
+"L": 0.28
+},
+"yaw": {
+"pelvis": -178,
+"chest": -162
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+-0.1,
+0.2
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "As 114, poll at (1012,580). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"116": {
+"LA": [
+[
+825,
+432
+],
+[
+740,
+460
+],
+[
+692,
+545
+]
+],
+"axe": {
+"butt": [
+583,
+537
+],
+"head": [
+983,
+625
+],
+"blade": [
+-0.2,
+0.98
+],
+"depth": -0.65,
+"conf": 0.8
+},
+"grip": {
+"R": 0.65,
+"L": 0.27
+},
+"yaw": {
+"pelvis": -172,
+"chest": -155
+},
+"depth": {
+"RA": [
+-0.4,
+-0.1
+],
+"LA": [
+0.2,
+0.1
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+0,
+0.2
+],
+"T": 0.35
+},
+"plant": "RL",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Poll at (1015,605). R arm hidden behind belly. Held 3 frames. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"119": {
+"RA": [
+[
+960,
+484
+],
+[
+945,
+580
+],
+[
+835,
+603
+]
+],
+"axe": {
+"butt": [
+587,
+466
+],
+"head": [
+912,
+655
+],
+"blade": [
+-0.45,
+0.89
+],
+"depth": -0.72,
+"conf": 0.6
+},
+"grip": {
+"R": 0.7,
+"L": 0.23
+},
+"yaw": {
+"pelvis": -165,
+"chest": -145
+},
+"depth": {
+"RA": [
+-0.3,
+-0.1
+],
+"LA": [
+0.2,
+0.2
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.35,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Axe head completely hidden behind torso; length interpolated. R arm hidden. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"120": {
+"RA": [
+[
+960,
+482
+],
+[
+938,
+575
+],
+[
+815,
+608
+]
+],
+"axe": {
+"butt": [
+593,
+433
+],
+"head": [
+880,
+652
+],
+"blade": [
+-0.55,
+0.84
+],
+"depth": -0.74,
+"conf": 0.6
+},
+"grip": {
+"R": 0.7,
+"L": 0.22
+},
+"yaw": {
+"pelvis": -163,
+"chest": -142
+},
+"depth": {
+"RA": [
+-0.3,
+-0.1
+],
+"LA": [
+0.2,
+0.2
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.4,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Head hidden; R fingertips just visible at (802,605). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"121": {
+"RA": [
+[
+960,
+480
+],
+[
+930,
+572
+],
+[
+812,
+602
+]
+],
+"axe": {
+"butt": [
+607,
+412
+],
+"head": [
+840,
+660
+],
+"blade": [
+-0.65,
+0.76
+],
+"depth": -0.76,
+"conf": 0.6
+},
+"grip": {
+"R": 0.75,
+"L": 0.2
+},
+"yaw": {
+"pelvis": -160,
+"chest": -138
+},
+"depth": {
+"RA": [
+-0.3,
+-0.1
+],
+"LA": [
+0.2,
+0.2
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.45,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Head hidden behind L thigh; R hand at the shaft at (795,602). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"122": {
+"RA": [
+[
+960,
+478
+],
+[
+915,
+565
+],
+[
+782,
+605
+]
+],
+"axe": {
+"butt": [
+653,
+378
+],
+"head": [
+787,
+680
+],
+"blade": [
+-0.86,
+0.51
+],
+"depth": -0.8,
+"conf": 0.75
+},
+"grip": {
+"R": 0.75,
+"L": 0.2
+},
+"yaw": {
+"pelvis": -155,
+"chest": -130
+},
+"depth": {
+"RA": [
+-0.2,
+-0.1
+],
+"LA": [
+0.2,
+0.2
+],
+"RL": [
+-0.1,
+0.1
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.5,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Neck behind L thigh, blade shows either side of it at (715,655) and (785,755). R hand visible on shaft above thigh. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"125": {
+"axe": {
+"butt": [
+708,
+360
+],
+"head": [
+731,
+675
+],
+"blade": [
+-0.98,
+0.2
+],
+"depth": -0.82,
+"conf": 0.8
+},
+"grip": {
+"R": 0.73,
+"L": 0.19
+},
+"yaw": {
+"pelvis": -150,
+"chest": -120
+},
+"depth": {
+"RA": [
+-0.1,
+-0.1
+],
+"LA": [
+0.1,
+0.2
+],
+"RL": [
+-0.1,
+0
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.55,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Shaft seen strongly end-on, butt toward camera. Neck behind L knee. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"126": {
+"axe": {
+"butt": [
+735,
+357
+],
+"head": [
+703,
+668
+],
+"blade": [
+-1.0,
+-0.05
+],
+"depth": -0.83,
+"conf": 0.85
+},
+"grip": {
+"R": 0.7,
+"L": 0.19
+},
+"yaw": {
+"pelvis": -147,
+"chest": -117
+},
+"depth": {
+"RA": [
+-0.1,
+-0.1
+],
+"LA": [
+0.1,
+0.2
+],
+"RL": [
+-0.1,
+0
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.3
+},
+"plant": "RL",
+"conf": {
+"RA": 0.6,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Neck just behind L knee. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"127": {
+"axe": {
+"butt": [
+762,
+357
+],
+"head": [
+675,
+655
+],
+"blade": [
+-0.97,
+-0.25
+],
+"depth": -0.83,
+"conf": 0.9
+},
+"grip": {
+"R": 0.69,
+"L": 0.19
+},
+"yaw": {
+"pelvis": -140,
+"chest": -112
+},
+"depth": {
+"RA": [
+-0.1,
+-0.1
+],
+"LA": [
+0.1,
+0.2
+],
+"RL": [
+-0.1,
+0
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.25
+},
+"plant": "RL",
+"conf": {
+"RA": 0.6,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L foot unloading. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"128": {
+"axe": {
+"butt": [
+793,
+357
+],
+"head": [
+615,
+605
+],
+"blade": [
+-0.82,
+-0.57
+],
+"depth": -0.82,
+"conf": 0.97
+},
+"grip": {
+"R": 0.67,
+"L": 0.2
+},
+"yaw": {
+"pelvis": -135,
+"chest": -110
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.2
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.1,
+0.1
+],
+"T": 0.2
+},
+"plant": "R",
+"conf": {
+"RA": 0.6,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L foot off the ground. R arm mostly behind L thigh; R hand visible on shaft. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"131": {
+"LL": [
+[
+881,
+550
+],
+[
+718,
+545
+],
+[
+712,
+712
+]
+],
+"T": [
+[
+968,
+305
+],
+[
+985,
+390
+],
+[
+916,
+540
+]
+],
+"axe": {
+"butt": [
+812,
+340
+],
+"head": [
+567,
+590
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.75,
+"conf": 0.97
+},
+"grip": {
+"R": 0.64,
+"L": 0.19
+},
+"yaw": {
+"pelvis": -125,
+"chest": -105
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.3,
+0
+],
+"T": 0.1
+},
+"plant": "R",
+"conf": {
+"RA": 0.6,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Existing L knee was 40 px low. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"133": {
+"LL": [
+[
+880,
+520
+],
+[
+748,
+503
+],
+[
+722,
+652
+]
+],
+"axe": {
+"butt": [
+820,
+287
+],
+"head": [
+535,
+590
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.65,
+"conf": 0.97
+},
+"grip": {
+"R": 0.64,
+"L": 0.17
+},
+"yaw": {
+"pelvis": -115,
+"chest": -102
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.6,
+0
+],
+"T": 0
+},
+"plant": "R",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L leg: kneecap at (740,480), boot sole at (690,690). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"135": {
+"LL": [
+[
+872,
+490
+],
+[
+782,
+467
+],
+[
+765,
+618
+]
+],
+"RL": [
+[
+885,
+505
+],
+[
+858,
+660
+],
+[
+900,
+782
+]
+],
+"T": [
+[
+970,
+248
+],
+[
+945,
+343
+],
+[
+883,
+485
+]
+],
+"axe": {
+"butt": [
+825,
+237
+],
+"head": [
+535,
+577
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.55,
+"conf": 0.97
+},
+"grip": {
+"R": 0.63,
+"L": 0.17
+},
+"yaw": {
+"pelvis": -102,
+"chest": -102
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.75,
+0.1
+],
+"T": 0
+},
+"plant": "R",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.7,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "Existing L leg was a copy of the R leg. True L knee is at belly height, shin vertical; R thigh behind it. R toe only, last contact. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"136": {
+"LL": [
+[
+868,
+482
+],
+[
+815,
+458
+],
+[
+880,
+592
+]
+],
+"T": [
+[
+1025,
+310
+],
+[
+955,
+345
+],
+[
+856,
+483
+]
+],
+"axe": {
+"butt": [
+850,
+180
+],
+"head": [
+545,
+557
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.45,
+"conf": 0.97
+},
+"grip": {
+"R": 0.71,
+"L": 0.16
+},
+"yaw": {
+"pelvis": -95,
+"chest": -100
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.9,
+0.1
+],
+"T": -0.1
+},
+"plant": "none",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.75,
+"T": 0.7
+},
+"note": "Existing L leg was a copy of the R leg. L knee at (812,450) in front of the belly, shin folded back to boot at (890,600). Toe just clear of the floor. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"138": {
+"LL": [
+[
+850,
+477
+],
+[
+832,
+467
+],
+[
+932,
+597
+]
+],
+"axe": {
+"butt": [
+868,
+158
+],
+"head": [
+558,
+543
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.4,
+"conf": 0.97
+},
+"grip": {
+"R": 0.68,
+"L": 0.16
+},
+"yaw": {
+"pelvis": -95,
+"chest": -105
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.95,
+0.1
+],
+"T": -0.1
+},
+"plant": "none",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L leg passes in front of the R thigh; existing one ran 120 px too low. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"139": {
+"LL": [
+[
+805,
+472
+],
+[
+862,
+508
+],
+[
+965,
+618
+]
+],
+"axe": {
+"butt": [
+883,
+133
+],
+"head": [
+575,
+533
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.35,
+"conf": 0.97
+},
+"grip": {
+"R": 0.69,
+"L": 0.17
+},
+"yaw": {
+"pelvis": -98,
+"chest": -110
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.85,
+0.1
+],
+"T": -0.1
+},
+"plant": "none",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L knee cap at (850,505). Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+},
+"140": {
+"LL": [
+[
+800,
+478
+],
+[
+890,
+518
+],
+[
+1005,
+618
+]
+],
+"axe": {
+"butt": [
+913,
+104
+],
+"head": [
+595,
+510
+],
+"blade": [
+-0.8,
+-0.6
+],
+"depth": -0.3,
+"conf": 0.97
+},
+"grip": {
+"R": 0.76,
+"L": 0.18
+},
+"yaw": {
+"pelvis": -100,
+"chest": -115
+},
+"depth": {
+"RA": [
+0,
+0
+],
+"LA": [
+0.1,
+0.1
+],
+"RL": [
+0,
+0
+],
+"LL": [
+0.75,
+0.1
+],
+"T": -0.1
+},
+"plant": "none",
+"conf": {
+"RA": 0.8,
+"LA": 0.8,
+"RL": 0.8,
+"LL": 0.8,
+"T": 0.7
+},
+"note": "L knee cap at (885,508). Existing guess ran knee 70 px down the shin. Grip values are fractions along the shaft as seen on screen; perspective stretches the nearer end."
+}
+}

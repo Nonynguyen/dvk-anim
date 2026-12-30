@@ -1,0 +1,11 @@
+{
+ "chon": "phat thang AS_Slash, blend vao 0,15 s",
+ "ly_do": "Qua AS_PlantToIdle thi nhat chem cham them 1 s. Blend thang giu nguyen thoi diem chem, kiem khong cat san.",
+ "do": {
+  "blend_0.15_s": {"khung_nhanh_nhat_sau_khi_bam": 14, "thoi_gian_s": 0.467, "mui_kiem_thap_nhat_cm": 0.4, "ban_tay_lun_vao_kiem_max_mm": 15.2, "chan_trai_truot_max_cm_khung": 0.4, "chan_phai": "buoc 42 cm cua chinh AS_Slash; trong luc blend chan nhac thap hon nen luot sat san, nhanh nhat 13,5 cm/khung"},
+  "blend_0.08_s": {"khung_nhanh_nhat_sau_khi_bam": 14, "ban_tay_lun_vao_kiem_max_mm": 14.0, "mui_kiem_thap_nhat_cm": 0.4, "ghi_chu": "mui kiem giat 20 cm o khung dau"},
+  "blend_0.25_s": {"khung_nhanh_nhat_sau_khi_bam": 14, "ban_tay_lun_vao_kiem_max_mm": 24.0, "mui_kiem_thap_nhat_cm": -0.25},
+  "qua_AS_PlantToIdle": {"khung_nhanh_nhat_sau_khi_bam": 44, "thoi_gian_s": 1.467, "ban_tay_lun_vao_kiem_max_mm": 2.9, "truot_chan_max_cm_khung": 0.53, "mui_kiem_thap_nhat_cm": 0.4}
+ },
+ "cach_do": "mo phong tron quaternion cuc bo trong Blender, chua thu trong UE"
+}

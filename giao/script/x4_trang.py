@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+import cv2, json, numpy as np, sys
+from concurrent.futures import ThreadPoolExecutor as X
+O = '../../web_anim/'; D = json.load(open('du_lieu.json')); D['A'], D['B'] = 18, 134
+def x(a): cv2.imwrite(O + f'f/{a}.jpg', cv2.resize(cv2.imread(f'f_{a:03d}.jpg')[0:1036], (999, 518), interpolation=cv2.INTER_AREA), [1, 84])
+with X(8) as e: list(e.map(x, [a for a in D['f'] if a <= 134]))
+D['pha'] = [[18,'Thủ thế','Đứng rộng chân, mũi giáo chúc xuống bên phải. Tay phải cầm một mình.'],[23,'Vung giáo lên','Tay phải hất giáo qua đầu, chân chưa rời đất.'],[28,'Lấy đà 1','Quay sang trái, gối phải chùng khoảng 85°, chân trái duỗi sau. Tay trái vào cầm chuôi.'],[35,'Chém 1','Xoay người qua phía máy, giáo quét ngang tầm ngực từ trái qua phải.'],[41,'Theo đà 1','Lưng còn quay về máy, giáo lướt tiếp sang trái rồi hất lên.'],[46,'Giáo qua đầu','Hai tay đưa giáo qua đầu, nhấc gối phải.'],[52,'Lấy đà 2','Bước chân phải tới, mũi giáo ngả ra sau vai.'],[56,'Chém 2','Xoay nhanh, giáo quét chéo từ cao xuống thấp.'],[59,'Hãm, gập người','Thân gập gần 40°, hai gối chùng, nén để bật.'],[62,'Bật nhảy','Bật lên, giáo kéo theo sau lưng.'],[66,'Trên không','Điểm cao nhất, co chân trái. Giáo chỉ ra xa máy.'],[72,'Rơi, lấy đà 3','Duỗi người, mũi giáo sang trái.'],[76,'Chém 3','Quét ngang đúng lúc chạm đất.'],[80,'Giữ dáng','Quỳ thấp, tay trái duỗi hết ra sau giữ giáo. Gần như đứng yên.'],[98,'Đứng dậy','Kéo giáo về, đứng lên.'],[105,'Múa giáo thu về','Giáo xoay một vòng trước người, chuyển lại sang tay phải.'],[116,'Về thủ thế','Khớp lại dáng đầu, nối vòng được.']]
+D['chem'] = [[37,'1'],[56,'2'],[77,'3']]
+json.dump(D, open('d.json', 'w', encoding='utf-8'), ensure_ascii=False); T = open('../../../anims/giao/script/mau.html', encoding='utf-8').read(); open(O + 'index.html', 'w', encoding='utf-8').write(T.replace('/*DATA*/', json.dumps(D, ensure_ascii=False)).replace('/*COMBO*/', open('../../../anims/giao/script/combo.js', encoding='utf-8').read()))
+f = D['f']; print('trang', len(T), 'khung', len([a for a in f if a <= 134]), 'nhay max', max(D['nhay']), 'hong min dung dat', min(h for h, a in zip(D['hong'], f) if not 62 <= a <= 74))

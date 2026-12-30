@@ -1,0 +1,9 @@
+const {spawn}=require('child_process'),fs=require('fs'),W=ms=>new Promise(r=>setTimeout(r,ms)),P=9393;
+const ch=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless=new','--disable-gpu','--allow-file-access-from-files','--remote-debugging-port='+P,'--user-data-dir=anims/giao/tmp/chrk4','--window-size=1440,1100','file:///anims/giao/web/index.html#slash'],{stdio:'ignore'});
+(async()=>{try{let t;for(let i=0;i<80&&!t;i++){await W(250);try{t=(await(await fetch(`http://127.0.0.1:${P}/json`)).json()).find(z=>z.type==='page'&&z.url.includes('index'))}catch{}}
+const ws=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let n=0;const cho={},loi=[];ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id)cho[m.id](m.result);else if(m.method==='Runtime.exceptionThrown')loi.push(m.params.exceptionDetails.exception?.description)};
+const S=(method,params={})=>new Promise(r=>{cho[++n]=r;ws.send(JSON.stringify({id:n,method,params}))}),E=async x=>(await S('Runtime.evaluate',{expression:x,returnByValue:true})).result.value;
+await S('Runtime.enable');await W(4000);const chup=async f=>fs.writeFileSync('../h7/'+f,Buffer.from((await S('Page.captureScreenshot',{format:'jpeg',quality:80})).data,'base64'));
+await E(`document.querySelectorAll('#s_kp button')[10].click();document.getElementById('slash').scrollIntoView()`);await W(1500);const H=`(()=>{const c=document.getElementById('s_n2').getContext('2d').getImageData(0,0,560,350).data;let h=0;for(let i=0;i<c.length;i+=4)h=(h*31+c[i])|0;return h})()`;
+const a=await E(H);await chup('tr_co.jpg');await E(`document.getElementById('s_v').click()`);await W(5000);const b=await E(H);await chup('tr_khong.jpg');await E(`document.getElementById('s_v').click()`);await W(800);const c=await E(H);
+console.log('bat/tat vay doi anh:',a!==b,'bat lai giong cu:',a===c,'loi',loi.join('|')||'khong');ws.close()}catch(e){console.log('LOI',e.message)}finally{ch.kill();process.exit()}})();

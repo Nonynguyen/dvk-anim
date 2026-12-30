@@ -1,0 +1,2 @@
+_d="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; while [ ! -f "$_d/.dvk_root" ] && [ "$_d" != / ]; do _d="$(dirname "$_d")"; done; . "$_d/moi_truong.sh"
+for x in "Ne_lui 126 vay" "Ne_lui 126 an" "Ne_toi 80 vay" "Ne_toi 80 an" "Ne_trai 66 vay" "Ne_trai 66 an" "Ne_phai 62 vay" "Ne_phai 62 an"; do echo $x; done | xargs -P 4 -L 1 bash -c 'if [ $2 = an ]; then export ANVAY=1; fi; "$DVK_BLENDER" -b --factory-startup anims/giao/tmp/luot/Ne1.blend --python-exit-code 1 -P anims/giao/script/n3_render.py -- 0-$(($1+1))/1 ben 640 640 w_$0_$2 $0 2>&1 | grep -E "Error|line "'

@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Đi và chạy cầm giáo: bản phác</title><style>
+:root{--bg:#eceef1;--card:#fff;--ink:#181b22;--mut:#59606f;--line:#d2d6de;--ac:#1f5fbf}
+@media(prefers-color-scheme:dark){:root{--bg:#12141a;--card:#1b1e26;--ink:#e8eaf0;--mut:#9ba2b3;--line:#323743;--ac:#7fb0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}.w{max-width:1480px;margin:0 auto;padding:24px 20px 72px}
+h1{font-size:28px;margin:0 0 4px;font-weight:640}h2{font-size:19px;margin:36px 0 8px;font-weight:620}.sub{color:var(--mut);margin:0 0 16px;max-width:80ch}a{color:var(--ac)}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:8px}canvas{display:block;width:100%;background:#23262d;border-radius:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:12px 0}.g{display:flex;gap:6px}button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 15px;cursor:pointer}button:hover{border-color:var(--ac)}button.on{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}input[type=range]{width:100%}label{display:inline-flex;gap:6px;align-items:center}
+.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}td,th{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:560}
+.p{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.p figure{margin:0;cursor:pointer}.p img{width:100%;display:block;border-radius:6px}.p figcaption{font-size:14px;color:var(--mut);margin-top:4px}.c{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:4px;vertical-align:4px}li{margin:5px 0;max-width:85ch}ul{padding-left:20px}
+.vd{margin:0 0 18px}.vd video{width:100%;display:block;border-radius:6px;background:#23262d}.vd figcaption{font-size:14px;color:var(--mut);margin-top:4px}@media(max-width:800px){.st{grid-template-columns:1fr}.p{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w"><p class="sub"><a href="ne.html" style="color:var(--ac)">Mới: bốn cú né cầm giáo</a></p><p class="sub"><a href="nghi.html" style="color:var(--ac)">Mới: thế nghỉ cắm giáo</a></p><h1>Đi và chạy cầm giáo</h1><p class="sub">Theo spear-walking-and-running.mp4. Cú vung cuối clip đã bỏ. <a href="index.html">Trang combo</a></p>
+<h2>Trên nhân vật, bản 2: làm lại chân</h2><div class="bar"><span class="g" id="vt"></span><button id="vp">Dừng</button><span class="sub" style="margin:0">Áp dụng cho mọi video.</span></div>
+<figure class="vd"><video src="../web_ghep/img/dc_chan.mp4?v=2" controls loop muted autoplay playsinline></video><figcaption>Riêng phần chân, đã ẩn váy</figcaption></figure>
+<figure class="vd"><video src="../web_ghep/img/dc_xem_2.mp4?v=2" controls loop muted autoplay playsinline></video><figcaption>Cả đoạn: thủ thế, đi, chạy, dừng về thủ thế</figcaption></figure>
+<figure class="vd"><video src="../web_ghep/img/dc_di.mp4?v=2" controls loop muted autoplay playsinline></video><figcaption>Vòng đi, đặt cạnh video mẫu</figcaption></figure>
+<figure class="vd"><video src="../web_ghep/img/dc_chay.mp4?v=2" controls loop muted autoplay playsinline></video><figcaption>Vòng chạy, đặt cạnh video mẫu (dấu tam giác là nút phát có sẵn trong clip)</figcaption></figure>
+<h2>Còn phải sửa</h2><ul><li>Vạt váy sau bị hất cao khi co chân lúc chạy, và chân còn xuyên váy ở nhiều khung.</li><li>Áo choàng còn chạm cán giáo lúc đi.</li><li>Đi sang chạy không có trong video, đoạn này tôi tự nối.</li><li>Tóc và vải chưa mô phỏng.</li></ul>
+<h2>Bản phác khung xương, bấm thử được</h2>
+<div class="st"><canvas id="m" width="1210" height="792"></canvas><canvas id="v" width="1210" height="792"></canvas></div>
+<div class="bar"><span class="g" id="dk"><button data-w="0">Đứng</button><button data-w="1">Đi</button><button data-w="2">Chạy</button><button id="au">Tự diễn</button></span><span class="g" id="sp"></span><span class="sub" style="margin:0">Giữ phím D hoặc → để đi, thêm Shift để chạy, thả ra để dừng.</span></div>
+<label for="r" class="sub" style="margin:0">Tua từng khung theo video (phím , và .)</label><input id="r" type="range" step="1">
+<p><i class="c" style="background:#1878ff"></i>tay chân phải &nbsp; <i class="c" style="background:#ff5a00"></i>trái &nbsp; <i class="c" style="background:#dc28dc"></i>giáo, vòng tròn là mũi lớn</p>
+<h2>Một vòng đi</h2><p class="sub">32 khung, 1,07 giây cho hai bước. Người đứng thẳng, tay trái đánh nhẹ, giáo kéo chéo sau lưng.</p><div class="p" id="p1"></div>
+<h2>Một vòng chạy</h2><p class="sub">23 khung, 0,77 giây cho hai bước. Thân đổ tới khoảng 30°, mỗi bước có lúc cả hai chân rời đất.</p><div class="p" id="p2"></div>
+<h2>Các đoạn trong video</h2><div class="tb"><table id="b"></table></div>
+<h2>Cần bạn xem</h2><ul><li>Nhịp đi và nhịp chạy đã vừa ý chưa?</li><li>Video chỉ có một kiểu dừng cho mỗi nhịp. Trong bản phác, thả phím lúc nào cũng dừng ngay bằng cách hòa dáng. Bản cuối nên có thêm kiểu dừng cho chân còn lại để chân không trượt.</li><li>Chuyển từ đi sang chạy không có trong video, tôi nối theo đúng nhịp chân.</li><li>Video đứng yên hoàn toàn khi thủ thế. Bản cuối cần thêm nhịp thở.</li></ul></div>
+<script>const D=/*DATA*/;const $=i=>document.getElementById(i),R='#1878ff',L='#ff5a00',C='#3cd23c',G='#dc28dc',T0=D.T0,N=D.k.length;
+const SEG=[[12,14,R],[14,16,R],[16,'P',R],[11,13,L],[13,15,L],[15,'T',L],[18,19,C],[5,6,C],[11,12,C],[6,8,R],[8,10,R],[5,7,L],[7,9,L]],J=a=>a==='P'?16:a==='T'?15:a-5;
+const CL={di:{vao:[36,90],lap:[90,122],ra:[154,201],v:7.5},chay:{vao:[207,246],lap:[246,269],ra:[269,292],v:34}};
+const lerp=(a,b,u)=>a+(b-a)*u,mix=(A,B,u)=>A.map((p,i)=>[lerp(p[0],B[i][0],u),lerp(p[1],B[i][1],u)]);
+const lay=t=>{const x=Math.max(0,Math.min(N-1.001,t-T0)),i=x|0;return mix(D.k[i],D.k[i+1],x-i)};
+function pose(s){if(s.n==='dung')return lay(31);const p=lay(s.t);if(s.n==='lap'){const[a,b]=CL[s.g].lap,w=6,q=s.t-(b-w);if(q>0){const u=q/w*.5;return mix(p,lay(a+q-w),u)}const q2=s.t-a;if(q2<w)return mix(p,lay(b+q2),.5*(1-q2/w))}return p}
+const xa=(A,B)=>{let d=0;for(let i=6;i<17;i++)d+=Math.hypot(A[i][0]-B[i][0],A[i][1]-B[i][1]);return d};
+const gan=(P,a,b)=>{let m=1e9,r=a;for(let t=a;t<b;t++){const d=xa(P,lay(t));if(d<m){m=d;r=t}}return r};
+let S={n:'dung',g:'di',t:31},muon=0,cu=null,pha=1,dat=0,v=0,tua=false,toc=1,au=true,at=0,hinh=pose(S);
+const vao=(n,g,t,b)=>{S={n,g,t};if(b){cu=hinh;pha=0}};
+function buoc(dt){const g=['','di','chay'][muon],c=CL[S.g];
+ if(S.n==='dung'){if(g)vao('vao',g,CL[g].vao[0],1)}
+ else{S.t+=dt;
+  if(!g&&S.n!=='ra'){const[a]=c.ra;vao('ra',S.g,gan(hinh,a,a+14),1)}
+  else if(g&&(g!==S.g||S.n==='ra')){const[a,b]=CL[g].lap;const t=S.n==='lap'?a+(S.t-c.lap[0])/(c.lap[1]-c.lap[0])*(b-a):gan(hinh,a,b);vao('lap',g,t,1)}
+  else if(S.n==='vao'&&S.t>=c.vao[1])vao('lap',S.g,c.lap[0]+S.t-c.vao[1]);
+  else if(S.n==='lap'&&S.t>=c.lap[1])S.t-=c.lap[1]-c.lap[0];
+  else if(S.n==='ra'&&S.t>=c.ra[1])vao('dung',S.g,31,1)}
+ const V=CL[S.g].v,q=S.n==='lap'?V:S.n==='vao'?V*Math.min(1,Math.max(0,(S.t-CL[S.g].vao[0]-(S.g==='chay'?10:4))/8)):S.n==='ra'?V*Math.max(0,1-(S.t-CL[S.g].ra[0])/(S.g==='chay'?10:20)):0;v+=(q-v)*Math.min(1,dt*.4);dat+=v*dt;if(pha<1)pha=Math.min(1,pha+dt/7)}
+const TEN={dung:'Thủ thế',di:{vao:'Bắt đầu đi',lap:'Đi, lặp vòng',ra:'Dừng đi'},chay:{vao:'Lấy đà chạy',lap:'Chạy, lặp vòng',ra:'Hãm lại'}};
+const M=$('m').getContext('2d'),W=$('v').getContext('2d');
+function xuong(c,k,w){c.lineCap='round';const g=k.slice(17);c.strokeStyle=G;c.lineWidth=w*.8;c.beginPath();c.moveTo(...g[0]);c.lineTo(...g[1]);c.stroke();c.beginPath();c.arc(...g[0],w*1.6,0,7);c.stroke();
+ for(const[a,b,m]of SEG){const p=k[J(a)],q=k[J(b)];if(a===16||a===15&&b==='T')continue;c.strokeStyle=m;c.lineWidth=w;c.beginPath();c.moveTo(...p);c.lineTo(...q);c.stroke()}
+ for(const[a,b,m]of[[11,15,R],[10,16,L]]){c.strokeStyle=m;c.lineWidth=w;c.beginPath();c.moveTo(...k[a]);c.lineTo(...k[b]);c.stroke()}
+ c.fillStyle=C;c.beginPath();c.arc(k[12][0]*.55+k[13][0]*.45,k[12][1]*.55+k[13][1]*.45,w*2.6,0,7);c.fill();c.fillStyle='#fff';for(let i=0;i<17;i++)if(i!==12){c.beginPath();c.arc(...k[i],w*.42,0,7);c.fill()}}
+const im={};D.f.forEach(f=>{const i=new Image;i.src='dc/'+f+'.jpg';im[f]=i});
+function ve(){const t=tua?+$('r').value:S.n==='dung'?31:S.t;let p=tua?lay(t):pose(S);if(!tua&&cu&&pha<1){const u=pha*pha*(3-2*pha);p=mix(cu,p,u)}hinh=p;
+ M.setTransform(1,0,0,1,0,0);M.fillStyle='#23262d';M.fillRect(0,0,1210,792);const Y=D.san;M.fillStyle='#2c303a';M.fillRect(0,Y-30,1210,792);M.strokeStyle='#454c5a';M.lineWidth=2;const z=150,o=((dat%z)+z)%z;for(let i=-3;i<12;i++){const x=i*z-o;M.beginPath();M.moveTo(605+(x-605)*.93,Y-30);M.lineTo(605+(x-605)*1.25,792);M.stroke()}
+ M.fillStyle='rgba(0,0,0,.4)';M.beginPath();M.ellipse(650,Y+4,130,11,0,0,7);M.fill();M.setTransform(1,0,0,1,650,0);xuong(M,p,11);M.setTransform(1,0,0,1,0,0);M.fillStyle='#e8eaf0';M.font='600 32px Segoe UI';M.fillText(tua?'Tua tay':S.n==='dung'?TEN.dung:TEN[S.g][S.n],28,50);
+ let b=D.t[0],j=0;D.t.forEach((x,i)=>{if(Math.abs(x-t)<Math.abs(b-t)){b=x;j=i}});const a=im[D.f[j]];if(a.complete&&a.naturalWidth)W.drawImage(a,0,0,1210,792);W.fillStyle='rgba(20,22,28,.8)';W.fillRect(0,0,390,48);W.fillStyle='#fff';W.font='26px Segoe UI';W.fillText('Video mẫu, khung '+D.f[j],18,34);if(!tua)$('r').value=Math.round(t);
+ document.querySelectorAll('#dk [data-w]').forEach(e=>e.classList.toggle('on',!tua&&!au&&+e.dataset.w===muon));$('au').classList.toggle('on',au&&!tua)}
+const KB=[[1,3.2],[0,2],[2,3.2],[0,1.8],[1,2.6],[2,2.6],[1,1.6],[0,2.2]],TG=KB.reduce((a,b)=>a+b[1],0);
+let tr=performance.now();function vong(t){const d=Math.min(.1,(t-tr)/1000)*toc;tr=t;if(!tua){if(au){at=(at+d)%TG;let q=at;for(const[w,s]of KB){if(q<s){muon=w;break}q-=s}}buoc(d*30)}ve();requestAnimationFrame(vong)}
+const dat2=w=>{tua=false;au=false;muon=w};document.querySelectorAll('#dk [data-w]').forEach(e=>e.onclick=()=>dat2(+e.dataset.w));$('au').onclick=()=>{tua=false;au=true;at=0};
+const ph=new Set,cn=()=>dat2(ph.has('d')||ph.has('arrowright')?(ph.has('shift')?2:1):0),la=k=>['d','arrowright','shift'].includes(k);
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();if(k===','||k==='.'){tua=true;$('r').value=+$('r').value+(k==='.'?1:-1);return}if(e.target.id==='r'&&k==='arrowright')return;if(la(k)&&!ph.has(k)){ph.add(k);if(ph.size>1||k!=='shift')cn()}});addEventListener('keyup',e=>{const k=e.key.toLowerCase();if(ph.delete(k)&&(k!=='shift'||ph.size))cn()});addEventListener('blur',()=>{if(ph.size){ph.clear();cn()}});
+$('r').min=T0;$('r').max=T0+N-1;$('r').oninput=()=>{tua=true};
+for(const x of[.25,.5,1]){const b=document.createElement('button');b.textContent=String(x).replace('.',',')+'×';b.onclick=()=>{toc=x;[...$('sp').children].forEach(z=>z.classList.toggle('on',z===b))};x===1&&b.classList.add('on');$('sp').append(b)}
+D.dang.forEach((P,i)=>P.forEach(([f,t])=>{const e=document.createElement('figure');e.innerHTML=`<img src="dc/x${f}.jpg" alt="${t}, khung ${f}"><figcaption>${t} (khung ${f})</figcaption>`;e.onclick=()=>{tua=true;$('r').value=D.t[D.f.indexOf(f)];$('m').scrollIntoView({behavior:'smooth',block:'center'})};$('p'+(i+1)).append(e)}));
+$('b').innerHTML='<tr><th>Clip</th><th>Khung trong video</th><th>Dài</th><th>Ghi chú</th></tr>'+D.bang.map(r=>'<tr>'+r.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('');
+const VS=[...document.querySelectorAll('video')];for(const x of[.25,.5,1]){const b=document.createElement('button');b.textContent=String(x).replace('.',',')+'×';b.onclick=()=>{VS.forEach(v=>v.playbackRate=x);[...$('vt').children].forEach(z=>z.classList.toggle('on',z===b))};x===1&&b.classList.add('on');$('vt').append(b)}$('vp').onclick=()=>{const d=!VS[0].paused;VS.forEach(v=>d?v.pause():v.play());$('vp').textContent=d?'Chạy':'Dừng'};window.__s=()=>({n:S.n,g:S.g,t:S.t,muon,tua});requestAnimationFrame(vong)</script></body></html>

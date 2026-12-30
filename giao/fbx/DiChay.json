@@ -1,0 +1,18 @@
+{
+"AS_G_Walk": {
+"khung": 64,
+"dai": 1.0666666666666667,
+"duong": [],
+"mui_nhanh": 39,
+"mui_v": 0.4,
+"lap": 1
+},
+"AS_G_Run": {
+"khung": 46,
+"dai": 0.7666666666666667,
+"duong": [],
+"mui_nhanh": 42,
+"mui_v": 1.8,
+"lap": 1
+}
+}

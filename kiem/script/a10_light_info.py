@@ -1,0 +1,9 @@
+"""a10_light_info.py -- ghi anim_info.json rieng cho AS_Light1..4. blender -b Knight_Light.blend -P a10_light_info.py -- <thu muc fbx>"""
+import bpy, sys, json, os, hashlib
+d = sys.argv[sys.argv.index('--') + 1:][0]; A = bpy.data.actions; C = {}; MT = {1: 'cheo phai sang trai', 2: 'ngang trai sang phai', 3: 'xoay tron vong roi hat tu duoi len', 4: 'lao toi, ngang phai sang trai'}
+for c in range(1, 5):
+    n = 'AS_Light%d' % c; a = A[n]; f = os.path.join(d, n + '.fbx'); s = [float(x) for x in a['tien_cm']]; N = int(a.frame_end); k, p = int(a['khung_noi']), int(a['nhanh_nhat']); pv = 'AS_Light%d' % (c - 1)
+    v = [round((s[min(N, i + 1)] - s[max(0, i - 1)]) * (15 if 0 < i < N else 30), 1) for i in range(N + 1)]
+    C[n] = dict(file=n + '.fbx', nguon='Sword_-_light_combo.glb (Universal Animation Library 2, Quaternius, CC0 1.0)', mo_ta=MT[c], sha256=hashlib.sha256(open(f, 'rb').read()).hexdigest(), dai_khung=N, dai_s=round(N / 30, 3), lap=False, toc_do_cm_s='theo duong cong', toc_do_capsule_cm_s=v, toc_do_theo_khung_cm_s=v, quang_duong_cm=round(s[-1], 1), duong_cong_tien_cm=s, duong_cong_cao_cm=list(a['cao_cm']), duong_cong_ngang_cm=list(a['ngang_cm']),
+        bat_dau_tu='AS_Idle khung 0' if c == 1 else '%s khung %d' % (pv, int(A[pv]['khung_noi'])), noi_vao='AS_Idle khung 0', blend_vao_s=.08 if c == 1 else .05, blend_ra_s=.12, khung_nhan_bam=4, khung_noi=k, blend_noi_s=.2 if c == 4 else .05, thoi_diem_noi_s=round(k / 30, 3), notify_luoi_nhanh_nhat_khung=p, notify_luoi_nhanh_nhat_s=round(p / 30, 3), cua_so_chem_khung=list(a['chem']), khung_nguon_60fps=list(a['khung_nguon']))
+json.dump({'bo': 'light', 'fps': 30, 'don_vi': 'cm', 'clip': C}, open(d + '/anim_info.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1); print('INFO', {n: (x['dai_khung'], x['khung_noi'], x['notify_luoi_nhanh_nhat_khung'], x['quang_duong_cm']) for n, x in C.items()})

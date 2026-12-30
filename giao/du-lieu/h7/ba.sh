@@ -1,0 +1,5 @@
+# ba.sh "ten|TSV|TSV2|TSV3" ... : mo phong song song, render, ghep voi wb
+_d="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; while [ ! -f "$_d/.dvk_root" ] && [ "$_d" != / ]; do _d="$(dirname "$_d")"; done; . "$_d/moi_truong.sh"
+cd $DVK; B="$DVK_BLENDER"; export OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8; T=16,20,26,34,40,64,76,94,106,116,144,160,168,176,196,224; N=""
+for q in "$@"; do IFS='|' read -r x a b c <<< "$q"; N="$N $x"; ( TSV="$a" TSV2="$b" TSV3="$c" timeout 280 "$B" -b --factory-startup anims/giao/tmp/h7/Danh.blend --python-exit-code 1 -P anims/giao/script/t1_vai.py -- $DVK/anims/giao/tmp/h7/$x.blend 2>&1 | grep -E "Error|line |xong"; XA=4.4 OUT=anims/giao/tmp/h7/r THEO=1 "$B" -b --factory-startup anims/giao/tmp/h7/$x.blend -P anims/giao/script/h8_render.py -- $T A,C 480 360 $x Chuoi 2>&1 | grep -E "Error|line " ) & done; wait
+python anims/giao/tmp/h7/gheptp.py anims/giao/tmp/h7/tp1.jpg 20,26,40,64,76,94 C wb $N; python anims/giao/tmp/h7/gheptp.py anims/giao/tmp/h7/tp2.jpg 106,144,160,168,176,224 A wb $N; ffmpeg -v error -y -i anims/giao/tmp/h7/tp1.jpg -i anims/giao/tmp/h7/tp2.jpg -filter_complex vstack anims/giao/tmp/h7/tp3.jpg

@@ -1,0 +1,5 @@
+A09 lan 3 - vay AS_SlashHeavy va AS_Jump, 2026-12-24. 142 xuong, 30 fps, cung skeleton va cach nhap voi V3/Anim.
+CHI khoa cua 35 xuong skirt_* doi (tam vay hong bam skirt_l_01, skirt_r_01). 107 xuong con lai trung ban cu: lech 0,0 mm, 0,0 do. Thoi luong 71 va 52 khung, moc chem, duong cong toc do khong doi. Hai khung dau, hai khung cuoi giu nguyen.
+sha256: AS_SlashHeavy 08facc114c98..., AS_Jump 73707e9710ea...
+Ban cu: sao_luu/ (hai FBX cua V3/Anim, bon uasset).
+So do truoc va sau: kit/reports/A09/03/do_vay.json. Bao cao: kit/reports/A09/03/report.md.

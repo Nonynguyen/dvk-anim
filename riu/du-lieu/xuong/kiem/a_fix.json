@@ -1,0 +1,4 @@
+{"27":{"axe":{"butt":[430,273],"head":[1016,443]}},
+"30":{"axe":{"butt":[423,233],"head":[1014,378],"blade":[0.24,-0.97]}},
+"40":{"axe":{"butt":[443,385],"head":[1027,388],"blade":[0,-1]},"note":"interpolated limbs, axe measured; L hand open beside the shaft, not closed yet"},
+"42":{"axe":{"butt":[455,416],"head":[1056,463],"blade":[0,0],"depth":0.1},"grip":{"L":0.71},"LA":[[818,440],[853,530],[883,478]],"note":"interpolated limbs, axe and L arm measured; blade exactly edge-on while the axe is rolled from edge-up to edge-down"}}
